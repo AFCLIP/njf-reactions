@@ -1,0 +1,492 @@
+[
+ {
+  "name": "just-shut-the-fuck-up",
+  "line": "Just shut the fuck up.",
+  "tags": [
+   "shut-up"
+  ],
+  "source": "2130906856994595026",
+  "start": 55.35,
+  "end": 57.04,
+  "seconds": 1.69,
+  "file": "njfreact\\clips\\just-shut-the-fuck-up.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "why-dont-you-just-shut-the-fuck-up",
+  "line": "Why don't you just shut the fuck up?",
+  "tags": [
+   "shut-up"
+  ],
+  "source": "2125470535853421032",
+  "start": 15.57,
+  "end": 17.26,
+  "seconds": 1.69,
+  "file": "njfreact\\clips\\why-dont-you-just-shut-the-fuck-up.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "shut-up-shut-up-shut-up",
+  "line": "Shut up. Shut up. Shut up.",
+  "tags": [
+   "shut-up"
+  ],
+  "source": "2130906856994595026",
+  "start": 124.55,
+  "end": 130.46,
+  "seconds": 5.91,
+  "file": "njfreact\\clips\\shut-up-shut-up-shut-up.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "shut-up-shut-up",
+  "line": "Shut up. Shut up.",
+  "tags": [
+   "shut-up"
+  ],
+  "source": "2128344968918114810",
+  "start": 203.73,
+  "end": 206.19,
+  "seconds": 2.46,
+  "file": "njfreact\\clips\\shut-up-shut-up.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "who-cares",
+  "line": "Who cares?",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2125825662212817146",
+  "start": 9.35,
+  "end": 10.06,
+  "seconds": 0.71,
+  "file": "njfreact\\clips\\who-cares.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "who-cares-2",
+  "line": "Who cares?",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2125807368336454131",
+  "start": 5.97,
+  "end": 7.41,
+  "seconds": 1.44,
+  "file": "njfreact\\clips\\who-cares-2.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "nobody-cares",
+  "line": "But nobody cares.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2130449152484188417",
+  "start": 77.89,
+  "end": 79.71,
+  "seconds": 1.82,
+  "file": "njfreact\\clips\\nobody-cares.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-dont-care-at-all-about-you",
+  "line": "No, again, I don't care at all about you.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2124601595468153327",
+  "start": 19.13,
+  "end": 21.03,
+  "seconds": 1.9,
+  "file": "njfreact\\clips\\i-dont-care-at-all-about-you.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "thats-too-bad",
+  "line": "Well, then that's too bad.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2130900651517624417",
+  "start": 639.73,
+  "end": 641.47,
+  "seconds": 1.74,
+  "file": "njfreact\\clips\\thats-too-bad.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "by-definition-its-a-cope",
+  "line": "By definition, it's a cope.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2128357624374858198",
+  "start": 97.69,
+  "end": 99.99,
+  "seconds": 2.3,
+  "file": "njfreact\\clips\\by-definition-its-a-cope.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "youre-a-pussy-dude",
+  "line": "You're a pussy, dude.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2130905844267262355",
+  "start": 12.13,
+  "end": 13.42,
+  "seconds": 1.29,
+  "file": "njfreact\\clips\\youre-a-pussy-dude.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "fucking-idiot",
+  "line": "Fucking idiot.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2127897671851770082",
+  "start": 203.87,
+  "end": 204.97,
+  "seconds": 1.1,
+  "file": "njfreact\\clips\\fucking-idiot.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "you-fucking-idiot",
+  "line": "You fucking idiot.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2128006089094652403",
+  "start": 306.01,
+  "end": 307.45,
+  "seconds": 1.44,
+  "file": "njfreact\\clips\\you-fucking-idiot.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "you-idiot",
+  "line": "You idiot.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2130030050921845189",
+  "start": 1685.47,
+  "end": 1687.03,
+  "seconds": 1.56,
+  "file": "njfreact\\clips\\you-idiot.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "the-guys-an-idiot",
+  "line": "The guy's an idiot.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2128735316777591174",
+  "start": 19.25,
+  "end": 20.24,
+  "seconds": 0.99,
+  "file": "njfreact\\clips\\the-guys-an-idiot.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "pathological-liar",
+  "line": "Pathological liar.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2128006089094652403",
+  "start": 6.57,
+  "end": 7.83,
+  "seconds": 1.26,
+  "file": "njfreact\\clips\\pathological-liar.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "fuck-you",
+  "line": "Fuck you.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2128366895657369659",
+  "start": 139.67,
+  "end": 140.93,
+  "seconds": 1.26,
+  "file": "njfreact\\clips\\fuck-you.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "fuck-you-get-it-together",
+  "line": "If that's you, fuck you, get it together.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2125114897256378495",
+  "start": 241.57,
+  "end": 244.87,
+  "seconds": 3.3,
+  "file": "njfreact\\clips\\fuck-you-get-it-together.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "grow-up-grow-up",
+  "line": "It's like, grow up, grow up.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2125114897256378495",
+  "start": 249.63,
+  "end": 253.15,
+  "seconds": 3.52,
+  "file": "njfreact\\clips\\grow-up-grow-up.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "get-it-together-now",
+  "line": "Get it together now.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2128709710195081640",
+  "start": 323.09,
+  "end": 325.61,
+  "seconds": 2.52,
+  "file": "njfreact\\clips\\get-it-together-now.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-are-you-talking-about",
+  "line": "What are you talking about?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2128360752499282158",
+  "start": 73.85,
+  "end": 75.47,
+  "seconds": 1.62,
+  "file": "njfreact\\clips\\what-are-you-talking-about.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-the-fuck",
+  "line": "What the fuck?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2127643349457031636",
+  "start": 13.47,
+  "end": 14.44,
+  "seconds": 0.97,
+  "file": "njfreact\\clips\\what-the-fuck.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "are-you-insane",
+  "line": "Are you insane?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2127897671851770082",
+  "start": 392.51,
+  "end": 394.03,
+  "seconds": 1.52,
+  "file": "njfreact\\clips\\are-you-insane.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "yeah-thats-crazy",
+  "line": "Yeah, that's crazy.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2130537026315526643",
+  "start": 5.89,
+  "end": 7.19,
+  "seconds": 1.3,
+  "file": "njfreact\\clips\\yeah-thats-crazy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "thats-ridiculous",
+  "line": "That's ridiculous.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2130902012489556245",
+  "start": 198.69,
+  "end": 200.01,
+  "seconds": 1.32,
+  "file": "njfreact\\clips\\thats-ridiculous.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "yeah-thats-hilarious",
+  "line": "Yeah, that's hilarious.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2130905844267262355",
+  "start": 5.61,
+  "end": 6.96,
+  "seconds": 1.35,
+  "file": "njfreact\\clips\\yeah-thats-hilarious.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "am-i-wrong",
+  "line": "Am I wrong?",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2127643349457031636",
+  "start": 142.67,
+  "end": 143.9,
+  "seconds": 1.23,
+  "file": "njfreact\\clips\\am-i-wrong.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "tell-me-im-wrong",
+  "line": "I said, tell me I'm wrong.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2129346765648511220",
+  "start": 3.37,
+  "end": 4.95,
+  "seconds": 1.58,
+  "file": "njfreact\\clips\\tell-me-im-wrong.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "youre-blowing-my-mind-dude",
+  "line": "Well, you're blowing my mind, dude. This is crazy.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2130902336721887466",
+  "start": 46.3,
+  "end": 48.98,
+  "seconds": 2.68,
+  "file": "njfreact\\clips\\youre-blowing-my-mind-dude.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "shut-the-fuck-up-2",
+  "line": "Shut the fuck up.",
+  "tags": [
+   "shut-up"
+  ],
+  "source": "2127643349457031636",
+  "start": 52.47,
+  "end": 53.95,
+  "seconds": 1.48,
+  "file": "njfreact\\clips\\shut-the-fuck-up-2.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "shut-the-fuck-up-2-v-cap",
+  "line": "Shut the fuck up.",
+  "tags": [
+   "shut-up"
+  ],
+  "source": "2127643349457031636",
+  "start": 52.47,
+  "end": 53.95,
+  "seconds": 1.48,
+  "file": "njfreact\\clips\\shut-the-fuck-up-2-v-cap.mp4",
+  "caption": true,
+  "vertical": true
+ },
+ {
+  "name": "dude-please",
+  "line": "Dude, please.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2127643349457031636",
+  "start": 24.75,
+  "end": 26.55,
+  "seconds": 1.8,
+  "file": "njfreact\\clips\\dude-please.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "purposely-ignorant-or-just-retarded",
+  "line": "Is he purposely ignorant or just retarded?",
+  "tags": [
+   "insult"
+  ],
+  "source": "2130906856994595026",
+  "start": 120.07,
+  "end": 121.86,
+  "seconds": 1.79,
+  "file": "njfreact\\clips\\purposely-ignorant-or-just-retarded.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-is-retarded",
+  "line": "That is retarded.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2129346765648511220",
+  "start": 26.03,
+  "end": 27.45,
+  "seconds": 1.42,
+  "file": "njfreact\\clips\\that-is-retarded.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "if-you-really-are-retarded",
+  "line": "How to win friends and influence people if you really are retarded.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2125823453517484152",
+  "start": 137.91,
+  "end": 141.26,
+  "seconds": 3.35,
+  "file": "njfreact\\clips\\if-you-really-are-retarded.mp4",
+  "caption": false,
+  "vertical": false
+ }
+]
