@@ -38,6 +38,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [you-fucking-idiot](clips/you-fucking-idiot.mp4) | You fucking idiot. | 1.4s | insult | [2128006089094652403](https://x.com/asukagrypr/status/2128006089094652403) 5:06.01 |
 | [you-idiot](clips/you-idiot.mp4) | You idiot. | 1.6s | insult | [2130030050921845189](https://x.com/asukagrypr/status/2130030050921845189) 28:05.47 |
 | [youre-a-pussy-dude](clips/youre-a-pussy-dude.mp4) | You're a pussy, dude. | 1.3s | insult | [2130905844267262355](https://x.com/asukagrypr/status/2130905844267262355) 0:12.13 |
+| [finally-on-its-way-out](clips/finally-on-its-way-out.mp4) | I'm glad to see that it's finally on its way out. | 3.1s | relief | [2125813351049740560](https://x.com/asukagrypr/status/2125813351049740560) 2:58.75 |
 | [yeah-thats-hilarious](clips/yeah-thats-hilarious.mp4) | Yeah, that's hilarious. | 1.4s | sarcasm | [2130905844267262355](https://x.com/asukagrypr/status/2130905844267262355) 0:05.61 |
 | [youre-blowing-my-mind-dude](clips/youre-blowing-my-mind-dude.mp4) | Well, you're blowing my mind, dude. This is crazy. | 2.7s | sarcasm | [2130902336721887466](https://x.com/asukagrypr/status/2130902336721887466) 0:46.30 |
 | [just-shut-the-fuck-up](clips/just-shut-the-fuck-up.mp4) | Just shut the fuck up. | 1.7s | shut-up | [2130906856994595026](https://x.com/asukagrypr/status/2130906856994595026) 0:55.35 |

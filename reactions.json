@@ -614,5 +614,19 @@
   "file": "njfreact\\clips\\im-so-tired.mp4",
   "caption": false,
   "vertical": false
+ },
+ {
+  "name": "finally-on-its-way-out",
+  "line": "I'm glad to see that it's finally on its way out.",
+  "tags": [
+   "relief"
+  ],
+  "source": "2125813351049740560",
+  "start": 178.75,
+  "end": 181.88,
+  "seconds": 3.13,
+  "file": "njfreact\\clips\\finally-on-its-way-out.mp4",
+  "caption": false,
+  "vertical": false
  }
 ]
