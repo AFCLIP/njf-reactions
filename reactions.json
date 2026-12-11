@@ -628,5 +628,117 @@
   "file": "njfreact\\clips\\finally-on-its-way-out.mp4",
   "caption": false,
   "vertical": false
+ },
+ {
+  "name": "is-it-just-me-or-is-it-getting-dumber",
+  "line": "Is it just me or is it getting dumber?",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2131262811489882211",
+  "start": 3.45,
+  "end": 5.81,
+  "seconds": 2.36,
+  "file": "njfreact\\clips\\is-it-just-me-or-is-it-getting-dumber.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "every-single-one-of-these-is-trash",
+  "line": "Every single one of these is trash.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2131262811489882211",
+  "start": 14.21,
+  "end": 17.77,
+  "seconds": 3.56,
+  "file": "njfreact\\clips\\every-single-one-of-these-is-trash.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "theyre-all-stupid-each-stupider",
+  "line": "They're all stupid, every single one and each stupider than the last.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2131262811489882211",
+  "start": 30.09,
+  "end": 36.33,
+  "seconds": 6.24,
+  "file": "njfreact\\clips\\theyre-all-stupid-each-stupider.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "how-are-you-people-real",
+  "line": "How are you people real?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2131265207595073736",
+  "start": 23.85,
+  "end": 26.19,
+  "seconds": 2.34,
+  "file": "njfreact\\clips\\how-are-you-people-real.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "do-you-know-who-i-am",
+  "line": "Do you know who I am?",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2131265207595073736",
+  "start": 118.13,
+  "end": 120.25,
+  "seconds": 2.12,
+  "file": "njfreact\\clips\\do-you-know-who-i-am.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-doesnt-even-make-any-sense",
+  "line": "It doesn't even make any sense.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2131246011427537246",
+  "start": 125.89,
+  "end": 127.88,
+  "seconds": 1.99,
+  "file": "njfreact\\clips\\it-doesnt-even-make-any-sense.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "thats-just-retarded",
+  "line": "That's just retarded.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2131246011427537246",
+  "start": 172.75,
+  "end": 174.39,
+  "seconds": 1.64,
+  "file": "njfreact\\clips\\thats-just-retarded.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "everybodys-lost-their-minds",
+  "line": "Everybody's just totally lost their minds.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2131246370342465679",
+  "start": 4.93,
+  "end": 7.28,
+  "seconds": 2.35,
+  "file": "njfreact\\clips\\everybodys-lost-their-minds.mp4",
+  "caption": false,
+  "vertical": false
  }
 ]
