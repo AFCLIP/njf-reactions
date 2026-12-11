@@ -488,5 +488,131 @@
   "file": "njfreact\\clips\\if-you-really-are-retarded.mp4",
   "caption": false,
   "vertical": false
+ },
+ {
+  "name": "just-give-me-a-break",
+  "line": "Just give me a break.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2128006856933278119",
+  "start": 210.63,
+  "end": 211.6,
+  "seconds": 0.97,
+  "file": "njfreact\\clips\\just-give-me-a-break.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-mean-give-me-a-break",
+  "line": "I mean, give me a break.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2125094037212540952",
+  "start": 218.13,
+  "end": 219.22,
+  "seconds": 1.09,
+  "file": "njfreact\\clips\\i-mean-give-me-a-break.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "im-so-sick-of-these-people",
+  "line": "I'm so sick of these people.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2130030050921845189",
+  "start": 986.11,
+  "end": 987.48,
+  "seconds": 1.37,
+  "file": "njfreact\\clips\\im-so-sick-of-these-people.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "enough-already",
+  "line": "Enough already.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2128344968918114810",
+  "start": 150.75,
+  "end": 151.82,
+  "seconds": 1.07,
+  "file": "njfreact\\clips\\enough-already.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "just-stop-with-that",
+  "line": "Just stop with that.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2128344968918114810",
+  "start": 149.11,
+  "end": 150.86,
+  "seconds": 1.75,
+  "file": "njfreact\\clips\\just-stop-with-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "just-stop",
+  "line": "Just stop.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2125461310137872864",
+  "start": 58.73,
+  "end": 60.31,
+  "seconds": 1.58,
+  "file": "njfreact\\clips\\just-stop.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "can-we-just-stop",
+  "line": "Can we just stop?",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2127633027606151168",
+  "start": 232.81,
+  "end": 234.67,
+  "seconds": 1.86,
+  "file": "njfreact\\clips\\can-we-just-stop.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "its-just-too-annoying",
+  "line": "What, but it's just too annoying.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2125461310137872864",
+  "start": 0.0,
+  "end": 1.86,
+  "seconds": 1.86,
+  "file": "njfreact\\clips\\its-just-too-annoying.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "im-so-tired",
+  "line": "I'm so tired.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2125114897256378495",
+  "start": 395.29,
+  "end": 396.82,
+  "seconds": 1.53,
+  "file": "njfreact\\clips\\im-so-tired.mp4",
+  "caption": false,
+  "vertical": false
  }
 ]
