@@ -2,3 +2,4 @@ last_find.json
 *.tmp.mp4
 *.cap.png
 __pycache__/
+work/

@@ -740,5 +740,3148 @@
   "file": "njfreact\\clips\\everybodys-lost-their-minds.mp4",
   "caption": false,
   "vertical": false
+ },
+ {
+  "name": "thats-funny-1",
+  "line": "That's funny. Yeah, it's funny. It's all just funny.",
+  "tags": [],
+  "source": "2124601595468153327",
+  "start": 11.91,
+  "end": 14.41,
+  "seconds": 2.5,
+  "file": "njfreact\\clips\\thats-funny-1.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "thats-funny-2",
+  "line": "That's funny.",
+  "tags": [],
+  "source": "2128727355623657819",
+  "start": 21.91,
+  "end": 23.09,
+  "seconds": 1.18,
+  "file": "njfreact\\clips\\thats-funny-2.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "thats-so-funny",
+  "line": "That's so funny.",
+  "tags": [],
+  "source": "2128360752499282158",
+  "start": 60.63,
+  "end": 62.33,
+  "seconds": 1.7,
+  "file": "njfreact\\clips\\thats-so-funny.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "its-so-funny",
+  "line": "It's so funny.",
+  "tags": [],
+  "source": "2125449680079479158",
+  "start": 10.83,
+  "end": 11.98,
+  "seconds": 1.15,
+  "file": "njfreact\\clips\\its-so-funny.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "aliens-sure-why-not",
+  "line": "Aliens, sure, why not?",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2130891318285254831",
+  "start": 77.46,
+  "end": 79.26,
+  "seconds": 1.8,
+  "file": "njfreact\\clips\\aliens-sure-why-not.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "and-for-what-purpose",
+  "line": "And for what purpose?",
+  "tags": [
+   "disbelief",
+   "question"
+  ],
+  "source": "2132709695790170191",
+  "start": 411.63,
+  "end": 413.59,
+  "seconds": 1.96,
+  "file": "njfreact\\clips\\and-for-what-purpose.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "and-i-m-not-sure-which-is-worse",
+  "line": "And I'm not sure which is worse.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2125115664163803268",
+  "start": 108.26,
+  "end": 109.62,
+  "seconds": 1.36,
+  "file": "njfreact\\clips\\and-i-m-not-sure-which-is-worse.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "and-it-s-just-got-to-stop",
+  "line": "and it's just got to stop.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2128344968918114810",
+  "start": 5.88,
+  "end": 7.7,
+  "seconds": 1.82,
+  "file": "njfreact\\clips\\and-it-s-just-got-to-stop.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "and-they-re-dumb",
+  "line": "And they're dumb.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2132725612452434137",
+  "start": 183.65,
+  "end": 184.98,
+  "seconds": 1.33,
+  "file": "njfreact\\clips\\and-they-re-dumb.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "and-you-go-really",
+  "line": "And you go, really?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2125825662212817146",
+  "start": 20.4,
+  "end": 21.5,
+  "seconds": 1.1,
+  "file": "njfreact\\clips\\and-you-go-really.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "anyway-whatever",
+  "line": "Anyway, whatever",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2128551767822811411",
+  "start": 106.58,
+  "end": 108.12,
+  "seconds": 1.54,
+  "file": "njfreact\\clips\\anyway-whatever.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "but-i-mean-what-can-you-expect",
+  "line": "But I mean, what can you expect?",
+  "tags": [
+   "dismiss",
+   "sarcasm"
+  ],
+  "source": "2130537026315526643",
+  "start": 642.26,
+  "end": 643.9,
+  "seconds": 1.64,
+  "file": "njfreact\\clips\\but-i-mean-what-can-you-expect.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "but-that-s-really-all-you-got",
+  "line": "But that's really all you got",
+  "tags": [
+   "sarcasm",
+   "insult"
+  ],
+  "source": "2126824624013083107",
+  "start": 92.86,
+  "end": 95.0,
+  "seconds": 2.14,
+  "file": "njfreact\\clips\\but-that-s-really-all-you-got.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "but-you-understand-what-i-m-saying",
+  "line": "But you understand what I'm saying?",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2132703533317414952",
+  "start": 391.8,
+  "end": 393.64,
+  "seconds": 1.84,
+  "file": "njfreact\\clips\\but-you-understand-what-i-m-saying.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "chicken-shit-conservatives",
+  "line": "Chicken shit conservatives.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2127201161480724830",
+  "start": 500.14,
+  "end": 501.78,
+  "seconds": 1.64,
+  "file": "njfreact\\clips\\chicken-shit-conservatives.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "congratulations",
+  "line": "Congratulations.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2128366895657369659",
+  "start": 162.94,
+  "end": 163.9,
+  "seconds": 0.96,
+  "file": "njfreact\\clips\\congratulations.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "damn",
+  "line": "Damn.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2126771023949496445",
+  "start": 193.44,
+  "end": 194.44,
+  "seconds": 1.0,
+  "file": "njfreact\\clips\\damn.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "dude-no-fucking-way-is-that-real",
+  "line": "Dude, no fucking way, is that real?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2127241035684454531",
+  "start": 4.58,
+  "end": 7.3,
+  "seconds": 2.72,
+  "file": "njfreact\\clips\\dude-no-fucking-way-is-that-real.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "dude-no-way-no-way-is-that-real",
+  "line": "Dude, no way, no way, is that real?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2127241035684454531",
+  "start": 12.52,
+  "end": 16.44,
+  "seconds": 3.92,
+  "file": "njfreact\\clips\\dude-no-way-no-way-is-that-real.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "dude-nobody-cares",
+  "line": "Dude, nobody cares.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132721406257594775",
+  "start": 37.02,
+  "end": 38.96,
+  "seconds": 1.94,
+  "file": "njfreact\\clips\\dude-nobody-cares.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "enough-with-the-larp",
+  "line": "Enough with the LARP.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2128344968918114810",
+  "start": 151.74,
+  "end": 153.18,
+  "seconds": 1.44,
+  "file": "njfreact\\clips\\enough-with-the-larp.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "everyone-else-has-just-lost-their-fucking-mind",
+  "line": "Everyone else has just lost their fucking mind.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2130882870281752658",
+  "start": 273.64,
+  "end": 277.5,
+  "seconds": 3.86,
+  "file": "njfreact\\clips\\everyone-else-has-just-lost-their-fucking-mind.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "fuck-off-dude",
+  "line": "Fuck off, dude.",
+  "tags": [
+   "insult",
+   "shut-up"
+  ],
+  "source": "2132294949026898417",
+  "start": 41.98,
+  "end": 43.74,
+  "seconds": 1.76,
+  "file": "njfreact\\clips\\fuck-off-dude.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "fuck-that-guy",
+  "line": "Fuck that guy.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2131880477195903120",
+  "start": 420.78,
+  "end": 422.2,
+  "seconds": 1.42,
+  "file": "njfreact\\clips\\fuck-that-guy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "fuck-that",
+  "line": "Fuck that.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2130519348754399607",
+  "start": 38.84,
+  "end": 40.34,
+  "seconds": 1.5,
+  "file": "njfreact\\clips\\fuck-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "fuck-them",
+  "line": "Fuck them.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2130030050921845189",
+  "start": 923.54,
+  "end": 924.84,
+  "seconds": 1.3,
+  "file": "njfreact\\clips\\fuck-them.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "fuck-those-people",
+  "line": "Fuck those people.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2131880477195903120",
+  "start": 565.04,
+  "end": 566.78,
+  "seconds": 1.74,
+  "file": "njfreact\\clips\\fuck-those-people.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "fucking-pieces-of-shit",
+  "line": "Fucking pieces of shit.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2128737708151566746",
+  "start": 103.68,
+  "end": 105.38,
+  "seconds": 1.7,
+  "file": "njfreact\\clips\\fucking-pieces-of-shit.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "full-stop-period",
+  "line": "Full stop, period.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2125809497822363677",
+  "start": 147.76,
+  "end": 149.34,
+  "seconds": 1.58,
+  "file": "njfreact\\clips\\full-stop-period.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "gee-i-wonder-why",
+  "line": "Gee, I wonder why.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2132704061636104290",
+  "start": 156.68,
+  "end": 158.58,
+  "seconds": 1.9,
+  "file": "njfreact\\clips\\gee-i-wonder-why.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "good-job-bro",
+  "line": "Good job, bro.",
+  "tags": [
+   "sarcasm",
+   "thanks"
+  ],
+  "source": "2129346765648511220",
+  "start": 282.92,
+  "end": 284.28,
+  "seconds": 1.36,
+  "file": "njfreact\\clips\\good-job-bro.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "good-job",
+  "line": "Good job.",
+  "tags": [
+   "thanks"
+  ],
+  "source": "2129346765648511220",
+  "start": 284.22,
+  "end": 285.22,
+  "seconds": 1.0,
+  "file": "njfreact\\clips\\good-job.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "has-he-admitted-he-was-wrong",
+  "line": "Has he admitted he was wrong?",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2130906856994595026",
+  "start": 121.78,
+  "end": 122.92,
+  "seconds": 1.14,
+  "file": "njfreact\\clips\\has-he-admitted-he-was-wrong.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "he-s-a-piece-of-shit",
+  "line": "He's a piece of shit.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2130030050921845189",
+  "start": 552.68,
+  "end": 554.52,
+  "seconds": 1.84,
+  "file": "njfreact\\clips\\he-s-a-piece-of-shit.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "he-s-funny",
+  "line": "He's funny.",
+  "tags": [
+   "funny"
+  ],
+  "source": "2125809497822363677",
+  "start": 136.0,
+  "end": 137.2,
+  "seconds": 1.2,
+  "file": "njfreact\\clips\\he-s-funny.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "he-s-gone-totally-insane",
+  "line": "He's gone totally insane.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2130882870281752658",
+  "start": 16.9,
+  "end": 18.86,
+  "seconds": 1.96,
+  "file": "njfreact\\clips\\he-s-gone-totally-insane.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "he-s-obviously-not-the-guy",
+  "line": "He's obviously not the guy.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2130030050921845189",
+  "start": 1789.58,
+  "end": 1791.5,
+  "seconds": 1.92,
+  "file": "njfreact\\clips\\he-s-obviously-not-the-guy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "hey-shut-the-fuck-up",
+  "line": "Hey, shut the fuck up.",
+  "tags": [
+   "shut-up"
+  ],
+  "source": "2131951361298473044",
+  "start": 116.96,
+  "end": 118.5,
+  "seconds": 1.54,
+  "file": "njfreact\\clips\\hey-shut-the-fuck-up.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "how-about-that",
+  "line": "How about that?",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2125470535853421032",
+  "start": 17.18,
+  "end": 18.2,
+  "seconds": 1.02,
+  "file": "njfreact\\clips\\how-about-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "how-do-i-become-brave-like-you",
+  "line": "How do I become brave like you?",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2130905844267262355",
+  "start": 7.78,
+  "end": 9.02,
+  "seconds": 1.24,
+  "file": "njfreact\\clips\\how-do-i-become-brave-like-you.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "how-does-that-even-happen",
+  "line": "How does that even happen",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2131265207595073736",
+  "start": 121.14,
+  "end": 123.32,
+  "seconds": 2.18,
+  "file": "njfreact\\clips\\how-does-that-even-happen.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "how-sick-is-that",
+  "line": "How sick is that?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2130805312844402897",
+  "start": 43.26,
+  "end": 44.32,
+  "seconds": 1.06,
+  "file": "njfreact\\clips\\how-sick-is-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "how-s-that-any-different",
+  "line": "How's that any different?",
+  "tags": [
+   "question"
+  ],
+  "source": "2131880477195903120",
+  "start": 119.1,
+  "end": 120.78,
+  "seconds": 1.68,
+  "file": "njfreact\\clips\\how-s-that-any-different.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "how-s-that-going-to-work",
+  "line": "How's that going to work?",
+  "tags": [
+   "question",
+   "sarcasm"
+  ],
+  "source": "2128349937394205149",
+  "start": 153.16,
+  "end": 154.94,
+  "seconds": 1.78,
+  "file": "njfreact\\clips\\how-s-that-going-to-work.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-actually-don-t-care-what-country-it-is",
+  "line": "I actually don't care what country it is.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2130884243891085751",
+  "start": 22.26,
+  "end": 25.38,
+  "seconds": 3.12,
+  "file": "njfreact\\clips\\i-actually-don-t-care-what-country-it-is.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-can-t-wait",
+  "line": "I can't wait.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2127998114544202049",
+  "start": 71.3,
+  "end": 72.28,
+  "seconds": 0.98,
+  "file": "njfreact\\clips\\i-can-t-wait.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-didn-t-hear-you-no-i-m-sorry",
+  "line": "I didn't hear you, no, I'm sorry.",
+  "tags": [
+   "dismiss",
+   "sarcasm"
+  ],
+  "source": "2124606930392076321",
+  "start": 116.46,
+  "end": 118.46,
+  "seconds": 2.0,
+  "file": "njfreact\\clips\\i-didn-t-hear-you-no-i-m-sorry.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-don-t-know-what-that-means",
+  "line": "I don't know what that means.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2128357624374858198",
+  "start": 10.4,
+  "end": 11.86,
+  "seconds": 1.46,
+  "file": "njfreact\\clips\\i-don-t-know-what-that-means.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-mean-okay-that-s-your-plan",
+  "line": "I Mean, okay, that's your plan.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2132718528654647342",
+  "start": 183.74,
+  "end": 186.4,
+  "seconds": 2.66,
+  "file": "njfreact\\clips\\i-mean-okay-that-s-your-plan.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-mean-seriously",
+  "line": "I mean, seriously.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2130518637471731897",
+  "start": 136.7,
+  "end": 137.8,
+  "seconds": 1.1,
+  "file": "njfreact\\clips\\i-mean-seriously.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-mean-what-is-that",
+  "line": "I mean, what is that?",
+  "tags": [
+   "disbelief",
+   "question"
+  ],
+  "source": "2130543661691887767",
+  "start": 11.7,
+  "end": 13.3,
+  "seconds": 1.6,
+  "file": "njfreact\\clips\\i-mean-what-is-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-mean-whatever",
+  "line": "I mean, whatever.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2125114897256378495",
+  "start": 549.98,
+  "end": 551.28,
+  "seconds": 1.3,
+  "file": "njfreact\\clips\\i-mean-whatever.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-seriously-hate-that",
+  "line": "I seriously hate that",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2127995694879588694",
+  "start": 139.62,
+  "end": 141.42,
+  "seconds": 1.8,
+  "file": "njfreact\\clips\\i-seriously-hate-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-m-a-good-guy",
+  "line": "I'm a good guy.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2131481541142536452",
+  "start": 218.24,
+  "end": 219.38,
+  "seconds": 1.14,
+  "file": "njfreact\\clips\\i-m-a-good-guy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-m-done-with-the-cut-scenes",
+  "line": "I'm done with the cut scenes.",
+  "tags": [
+   "funny",
+   "annoyed"
+  ],
+  "source": "2126771023949496445",
+  "start": 4.08,
+  "end": 5.6,
+  "seconds": 1.52,
+  "file": "njfreact\\clips\\i-m-done-with-the-cut-scenes.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-m-like-okay-cool",
+  "line": "I'm like, okay, cool.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2129346765648511220",
+  "start": 81.14,
+  "end": 83.46,
+  "seconds": 2.32,
+  "file": "njfreact\\clips\\i-m-like-okay-cool.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-m-like-why-why-did-you-do-that",
+  "line": "I'm like, why, why did you do that?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2129346765648511220",
+  "start": 239.46,
+  "end": 242.56,
+  "seconds": 3.1,
+  "file": "njfreact\\clips\\i-m-like-why-why-did-you-do-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-m-so-sick-of-this-fat-ridiculous-clown",
+  "line": "I'm so sick of this fat, ridiculous clown.",
+  "tags": [
+   "insult",
+   "annoyed"
+  ],
+  "source": "2130895939913314718",
+  "start": 18.6,
+  "end": 22.2,
+  "seconds": 3.6,
+  "file": "njfreact\\clips\\i-m-so-sick-of-this-fat-ridiculous-clown.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-m-sorry",
+  "line": "I'm sorry.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2125099413848891715",
+  "start": 131.1,
+  "end": 131.86,
+  "seconds": 0.76,
+  "file": "njfreact\\clips\\i-m-sorry.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-just-is-it-getting-dumber",
+  "line": "It just, is it getting dumber?",
+  "tags": [
+   "insult",
+   "question"
+  ],
+  "source": "2131262811489882211",
+  "start": 1.04,
+  "end": 3.54,
+  "seconds": 2.5,
+  "file": "njfreact\\clips\\it-just-is-it-getting-dumber.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-was-crazy",
+  "line": "It was crazy.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2128366895657369659",
+  "start": 33.84,
+  "end": 34.98,
+  "seconds": 1.14,
+  "file": "njfreact\\clips\\it-was-crazy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-was-gamergate-fucking-idiot",
+  "line": "It was Gamergate, fucking idiot.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2130902012489556245",
+  "start": 292.02,
+  "end": 294.24,
+  "seconds": 2.22,
+  "file": "njfreact\\clips\\it-was-gamergate-fucking-idiot.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-a-complete-fraud",
+  "line": "It's a complete fraud.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2130537519649587204",
+  "start": 0.06,
+  "end": 1.24,
+  "seconds": 1.18,
+  "file": "njfreact\\clips\\it-s-a-complete-fraud.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-a-cope",
+  "line": "It's a cope.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2128357624374858198",
+  "start": 96.32,
+  "end": 97.72,
+  "seconds": 1.4,
+  "file": "njfreact\\clips\\it-s-a-cope.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-actually-crazy",
+  "line": "It's actually crazy.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2125461310137872864",
+  "start": 36.68,
+  "end": 38.3,
+  "seconds": 1.62,
+  "file": "njfreact\\clips\\it-s-actually-crazy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-broke-ugly-losers",
+  "line": "It's broke, ugly losers.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2128357624374858198",
+  "start": 51.62,
+  "end": 53.7,
+  "seconds": 2.08,
+  "file": "njfreact\\clips\\it-s-broke-ugly-losers.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-crazy",
+  "line": "It's crazy.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2125115664163803268",
+  "start": 110.7,
+  "end": 112.16,
+  "seconds": 1.46,
+  "file": "njfreact\\clips\\it-s-crazy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-done",
+  "line": "It's done.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2128006089094652403",
+  "start": 71.06,
+  "end": 72.54,
+  "seconds": 1.48,
+  "file": "njfreact\\clips\\it-s-done.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-fine",
+  "line": "It's fine.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2128343801731375397",
+  "start": 71.1,
+  "end": 72.08,
+  "seconds": 0.98,
+  "file": "njfreact\\clips\\it-s-fine.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-got-to-stop",
+  "line": "It's got to stop.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2128344968918114810",
+  "start": 153.12,
+  "end": 154.82,
+  "seconds": 1.7,
+  "file": "njfreact\\clips\\it-s-got-to-stop.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-gross-so-disgusting",
+  "line": "It's gross, so disgusting.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2130537026315526643",
+  "start": 639.56,
+  "end": 641.82,
+  "seconds": 2.26,
+  "file": "njfreact\\clips\\it-s-gross-so-disgusting.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-just-true",
+  "line": "It's just true.",
+  "tags": [
+   "agree",
+   "told-you"
+  ],
+  "source": "2132727373674291219",
+  "start": 115.4,
+  "end": 116.32,
+  "seconds": 0.92,
+  "file": "njfreact\\clips\\it-s-just-true.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-like-okay-sheesh",
+  "line": "It's like, okay, sheesh.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2128357624374858198",
+  "start": 128.52,
+  "end": 130.52,
+  "seconds": 2.0,
+  "file": "njfreact\\clips\\it-s-like-okay-sheesh.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-like-what",
+  "line": "It's like, what?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2125333820341948892",
+  "start": 80.7,
+  "end": 82.78,
+  "seconds": 2.08,
+  "file": "njfreact\\clips\\it-s-like-what.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-not-a-good-look",
+  "line": "It's not a good look.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2127998114544202049",
+  "start": 21.14,
+  "end": 22.46,
+  "seconds": 1.32,
+  "file": "njfreact\\clips\\it-s-not-a-good-look.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-not-based",
+  "line": "It's not based.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2131880477195903120",
+  "start": 731.0,
+  "end": 732.48,
+  "seconds": 1.48,
+  "file": "njfreact\\clips\\it-s-not-based.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-not-funny-anymore",
+  "line": "It's not funny anymore.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2128710173971902654",
+  "start": 218.0,
+  "end": 219.26,
+  "seconds": 1.26,
+  "file": "njfreact\\clips\\it-s-not-funny-anymore.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-pretty-sick-right",
+  "line": "It's pretty sick, right?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2129034514630660118",
+  "start": 87.64,
+  "end": 89.08,
+  "seconds": 1.44,
+  "file": "njfreact\\clips\\it-s-pretty-sick-right.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-so-crazy",
+  "line": "It's so crazy.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2127897671851770082",
+  "start": 54.48,
+  "end": 55.72,
+  "seconds": 1.24,
+  "file": "njfreact\\clips\\it-s-so-crazy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-so-gross",
+  "line": "It's so gross.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2131115000278520190",
+  "start": 49.02,
+  "end": 50.54,
+  "seconds": 1.52,
+  "file": "njfreact\\clips\\it-s-so-gross.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-true",
+  "line": "It's true.",
+  "tags": [
+   "agree"
+  ],
+  "source": "2132727373674291219",
+  "start": 116.26,
+  "end": 117.32,
+  "seconds": 1.06,
+  "file": "njfreact\\clips\\it-s-true.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-it-s-unbelievable",
+  "line": "It's, it's unbelievable.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2125115664163803268",
+  "start": 143.56,
+  "end": 145.14,
+  "seconds": 1.58,
+  "file": "njfreact\\clips\\it-s-it-s-unbelievable.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "just-a-little-joke",
+  "line": "Just a little joke.",
+  "tags": [
+   "funny"
+  ],
+  "source": "2128362013906899317",
+  "start": 123.84,
+  "end": 125.38,
+  "seconds": 1.54,
+  "file": "njfreact\\clips\\just-a-little-joke.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "just-stop-eating",
+  "line": "Just stop eating.",
+  "tags": [
+   "insult",
+   "funny"
+  ],
+  "source": "2127634134550081635",
+  "start": 253.74,
+  "end": 255.4,
+  "seconds": 1.66,
+  "file": "njfreact\\clips\\just-stop-eating.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "let-s-not-play-dumb",
+  "line": "Let's not play dumb.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2128357624374858198",
+  "start": 83.28,
+  "end": 85.2,
+  "seconds": 1.92,
+  "file": "njfreact\\clips\\let-s-not-play-dumb.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "like-no-way",
+  "line": "Like no way.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2132732584358768877",
+  "start": 63.14,
+  "end": 64.16,
+  "seconds": 1.02,
+  "file": "njfreact\\clips\\like-no-way.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "like-what-the-fuck",
+  "line": "Like what the fuck?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2125333820341948892",
+  "start": 82.72,
+  "end": 84.4,
+  "seconds": 1.68,
+  "file": "njfreact\\clips\\like-what-the-fuck.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "like-okay-brother",
+  "line": "Like, okay, brother.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2128006089094652403",
+  "start": 537.86,
+  "end": 539.78,
+  "seconds": 1.92,
+  "file": "njfreact\\clips\\like-okay-brother.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "like-what-the-fuck-is-going-on-there",
+  "line": "Like, what the fuck is going on there?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2125333820341948892",
+  "start": 157.88,
+  "end": 159.68,
+  "seconds": 1.8,
+  "file": "njfreact\\clips\\like-what-the-fuck-is-going-on-there.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "like-why-not-you-stupid-bastard",
+  "line": "Like, why not, you stupid bastard?",
+  "tags": [
+   "insult"
+  ],
+  "source": "2132725612452434137",
+  "start": 51.94,
+  "end": 55.0,
+  "seconds": 3.06,
+  "file": "njfreact\\clips\\like-why-not-you-stupid-bastard.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "like-wow-i-m-embarrassed-now",
+  "line": "Like, wow, I'm embarrassed now.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2127897671851770082",
+  "start": 176.7,
+  "end": 178.58,
+  "seconds": 1.88,
+  "file": "njfreact\\clips\\like-wow-i-m-embarrassed-now.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "listen-up-sunny-boy",
+  "line": "Listen up, sunny boy.",
+  "tags": [
+   "shut-up"
+  ],
+  "source": "2128006089094652403",
+  "start": 296.24,
+  "end": 298.22,
+  "seconds": 1.98,
+  "file": "njfreact\\clips\\listen-up-sunny-boy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "losers-that-don-t-get-it",
+  "line": "losers that don't get it.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2131951361298473044",
+  "start": 27.3,
+  "end": 29.34,
+  "seconds": 2.04,
+  "file": "njfreact\\clips\\losers-that-don-t-get-it.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "my-job-is-like-babysitting-idiots",
+  "line": "My job is like babysitting idiots.",
+  "tags": [
+   "insult",
+   "funny"
+  ],
+  "source": "2129346765648511220",
+  "start": 162.06,
+  "end": 165.8,
+  "seconds": 3.74,
+  "file": "njfreact\\clips\\my-job-is-like-babysitting-idiots.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "no-way-really",
+  "line": "No way, really?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2128362013906899317",
+  "start": 7.82,
+  "end": 9.48,
+  "seconds": 1.66,
+  "file": "njfreact\\clips\\no-way-really.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "no-way",
+  "line": "No way.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2127241035684454531",
+  "start": 95.82,
+  "end": 96.96,
+  "seconds": 1.14,
+  "file": "njfreact\\clips\\no-way.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "no-no-fucking-way",
+  "line": "No, no fucking way.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2127241035684454531",
+  "start": 94.0,
+  "end": 95.88,
+  "seconds": 1.88,
+  "file": "njfreact\\clips\\no-no-fucking-way.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "nobody-did",
+  "line": "Nobody did.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2130030050921845189",
+  "start": 1420.0,
+  "end": 1421.3,
+  "seconds": 1.3,
+  "file": "njfreact\\clips\\nobody-did.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "nobody-likes-this",
+  "line": "Nobody likes this.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132703533317414952",
+  "start": 184.18,
+  "end": 186.14,
+  "seconds": 1.96,
+  "file": "njfreact\\clips\\nobody-likes-this.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "nobody-really-cared",
+  "line": "Nobody really cared.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2127201161480724830",
+  "start": 177.82,
+  "end": 178.66,
+  "seconds": 0.84,
+  "file": "njfreact\\clips\\nobody-really-cared.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "nobody-thinks-that-s-good",
+  "line": "Nobody thinks that's good.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132703533317414952",
+  "start": 196.32,
+  "end": 197.76,
+  "seconds": 1.44,
+  "file": "njfreact\\clips\\nobody-thinks-that-s-good.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "nope",
+  "line": "Nope.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132726375547347408",
+  "start": 6.1,
+  "end": 7.3,
+  "seconds": 1.2,
+  "file": "njfreact\\clips\\nope.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "not-weird",
+  "line": "Not weird.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2125451504131911803",
+  "start": 189.24,
+  "end": 190.24,
+  "seconds": 1.0,
+  "file": "njfreact\\clips\\not-weird.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "now-what",
+  "line": "Now what?",
+  "tags": [
+   "question"
+  ],
+  "source": "2125099413848891715",
+  "start": 5.24,
+  "end": 6.26,
+  "seconds": 1.02,
+  "file": "njfreact\\clips\\now-what.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "oh-my-dude-okay",
+  "line": "Oh my, dude, okay.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2127241035684454531",
+  "start": 100.54,
+  "end": 103.82,
+  "seconds": 3.28,
+  "file": "njfreact\\clips\\oh-my-dude-okay.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "oh-but-i-m-the-bad-guy-right",
+  "line": "Oh, but I'm the bad guy, right?",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2130030050921845189",
+  "start": 1272.36,
+  "end": 1274.4,
+  "seconds": 2.04,
+  "file": "njfreact\\clips\\oh-but-i-m-the-bad-guy-right.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "oh-i-get-it-based",
+  "line": "Oh, I get it, based.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2131481541142536452",
+  "start": 7.9,
+  "end": 9.44,
+  "seconds": 1.54,
+  "file": "njfreact\\clips\\oh-i-get-it-based.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "oh-yeah-i-m-sure",
+  "line": "Oh, yeah, I'm sure.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2127641456601149821",
+  "start": 16.46,
+  "end": 17.98,
+  "seconds": 1.52,
+  "file": "njfreact\\clips\\oh-yeah-i-m-sure.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "okay-bro",
+  "line": "Okay, bro",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132248423571276240",
+  "start": 194.96,
+  "end": 196.22,
+  "seconds": 1.26,
+  "file": "njfreact\\clips\\okay-bro.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "okay-fine",
+  "line": "Okay, fine.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132727373674291219",
+  "start": 139.14,
+  "end": 140.28,
+  "seconds": 1.14,
+  "file": "njfreact\\clips\\okay-fine.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "okay-then-you-just-don-t-get-it",
+  "line": "Okay, then you just don't get it.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2132294949026898417",
+  "start": 89.0,
+  "end": 91.18,
+  "seconds": 2.18,
+  "file": "njfreact\\clips\\okay-then-you-just-don-t-get-it.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "okay",
+  "line": "Okay.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2125114897256378495",
+  "start": 349.34,
+  "end": 350.06,
+  "seconds": 0.72,
+  "file": "njfreact\\clips\\okay.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "our-country-is-a-joke",
+  "line": "Our country is a joke.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2130523187633172642",
+  "start": 38.04,
+  "end": 39.94,
+  "seconds": 1.9,
+  "file": "njfreact\\clips\\our-country-is-a-joke.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "pathetic-millennial",
+  "line": "pathetic millennial",
+  "tags": [
+   "insult"
+  ],
+  "source": "2127996130671931641",
+  "start": 42.9,
+  "end": 44.12,
+  "seconds": 1.22,
+  "file": "njfreact\\clips\\pathetic-millennial.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "really",
+  "line": "Really?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2128006089094652403",
+  "start": 144.3,
+  "end": 145.04,
+  "seconds": 0.74,
+  "file": "njfreact\\clips\\really.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "same-shit",
+  "line": "Same shit.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2130030050921845189",
+  "start": 1179.0,
+  "end": 1180.14,
+  "seconds": 1.14,
+  "file": "njfreact\\clips\\same-shit.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "see-that-s-what-i-m-saying",
+  "line": "See, that's what I'm saying.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2124604138940236124",
+  "start": 103.06,
+  "end": 103.94,
+  "seconds": 0.88,
+  "file": "njfreact\\clips\\see-that-s-what-i-m-saying.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "seriously-it-s-basic",
+  "line": "Seriously, it's basic.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2125823453517484152",
+  "start": 148.04,
+  "end": 150.7,
+  "seconds": 2.66,
+  "file": "njfreact\\clips\\seriously-it-s-basic.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "she-s-an-idiot",
+  "line": "She's an idiot.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2130449152484188417",
+  "start": 93.64,
+  "end": 94.98,
+  "seconds": 1.34,
+  "file": "njfreact\\clips\\she-s-an-idiot.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "shut-up-broke-piece-of-shit",
+  "line": "Shut up, broke piece of shit.",
+  "tags": [
+   "shut-up",
+   "insult"
+  ],
+  "source": "2132726375547347408",
+  "start": 31.32,
+  "end": 33.54,
+  "seconds": 2.22,
+  "file": "njfreact\\clips\\shut-up-broke-piece-of-shit.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "shut-up",
+  "line": "Shut up.",
+  "tags": [
+   "shut-up"
+  ],
+  "source": "2128344968918114810",
+  "start": 203.76,
+  "end": 205.0,
+  "seconds": 1.24,
+  "file": "njfreact\\clips\\shut-up.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "shut-up-2",
+  "line": "Shut up.",
+  "tags": [
+   "shut-up"
+  ],
+  "source": "2132726375547347408",
+  "start": 29.98,
+  "end": 31.38,
+  "seconds": 1.4,
+  "file": "njfreact\\clips\\shut-up-2.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "sick-totally-sick",
+  "line": "Sick, totally sick.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2130537026315526643",
+  "start": 556.92,
+  "end": 559.06,
+  "seconds": 2.14,
+  "file": "njfreact\\clips\\sick-totally-sick.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "so-true",
+  "line": "So true",
+  "tags": [
+   "agree"
+  ],
+  "source": "2125462445175230539",
+  "start": 30.82,
+  "end": 31.88,
+  "seconds": 1.06,
+  "file": "njfreact\\clips\\so-true.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "so-what-is-that",
+  "line": "So what is that?",
+  "tags": [
+   "question"
+  ],
+  "source": "2132713746091188474",
+  "start": 16.02,
+  "end": 17.62,
+  "seconds": 1.6,
+  "file": "njfreact\\clips\\so-what-is-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "so-yeah-pussies-whatever",
+  "line": "So, yeah, pussies, whatever.",
+  "tags": [
+   "insult",
+   "dismiss"
+  ],
+  "source": "2128366895657369659",
+  "start": 68.42,
+  "end": 71.28,
+  "seconds": 2.86,
+  "file": "njfreact\\clips\\so-yeah-pussies-whatever.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "so-you-know-good-luck",
+  "line": "So, you know, good luck.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2130030050921845189",
+  "start": 1200.0,
+  "end": 1202.02,
+  "seconds": 2.02,
+  "file": "njfreact\\clips\\so-you-know-good-luck.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "someone-has-to-flip-the-fucking-burgers-asshole",
+  "line": "Someone has to flip the fucking burgers, asshole.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2132726375547347408",
+  "start": 13.4,
+  "end": 16.72,
+  "seconds": 3.32,
+  "file": "njfreact\\clips\\someone-has-to-flip-the-fucking-burgers-asshole.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "something-has-gone-terribly-wrong",
+  "line": "Something has gone terribly wrong.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2130882870281752658",
+  "start": 250.2,
+  "end": 252.38,
+  "seconds": 2.18,
+  "file": "njfreact\\clips\\something-has-gone-terribly-wrong.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "something-s-wrong-with-me",
+  "line": "Something's wrong with me.",
+  "tags": [
+   "funny"
+  ],
+  "source": "2132724005266502093",
+  "start": 275.46,
+  "end": 277.28,
+  "seconds": 1.82,
+  "file": "njfreact\\clips\\something-s-wrong-with-me.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "sure-thing",
+  "line": "Sure thing.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2125114897256378495",
+  "start": 192.96,
+  "end": 193.96,
+  "seconds": 1.0,
+  "file": "njfreact\\clips\\sure-thing.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "sure-absolutely",
+  "line": "Sure, absolutely.",
+  "tags": [
+   "agree"
+  ],
+  "source": "2130891318285254831",
+  "start": 81.62,
+  "end": 83.18,
+  "seconds": 1.56,
+  "file": "njfreact\\clips\\sure-absolutely.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "thank-you-for-that",
+  "line": "Thank you for that.",
+  "tags": [
+   "thanks"
+  ],
+  "source": "2127643349457031636",
+  "start": 14.36,
+  "end": 15.7,
+  "seconds": 1.34,
+  "file": "njfreact\\clips\\thank-you-for-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "thank-you-for-the-money",
+  "line": "Thank you for the money.",
+  "tags": [
+   "thanks",
+   "funny"
+  ],
+  "source": "2127643349457031636",
+  "start": 15.78,
+  "end": 17.38,
+  "seconds": 1.6,
+  "file": "njfreact\\clips\\thank-you-for-the-money.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "thank-you-so-much",
+  "line": "Thank you so much.",
+  "tags": [
+   "thanks"
+  ],
+  "source": "2132297730563420362",
+  "start": 0.88,
+  "end": 1.96,
+  "seconds": 1.08,
+  "file": "njfreact\\clips\\thank-you-so-much.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "thanks-man",
+  "line": "Thanks, man.",
+  "tags": [
+   "thanks"
+  ],
+  "source": "2129773163487834368",
+  "start": 10.04,
+  "end": 11.2,
+  "seconds": 1.16,
+  "file": "njfreact\\clips\\thanks-man.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "thanks-mommy",
+  "line": "Thanks, mommy.",
+  "tags": [
+   "thanks",
+   "funny"
+  ],
+  "source": "2125669888245338466",
+  "start": 2.7,
+  "end": 3.78,
+  "seconds": 1.08,
+  "file": "njfreact\\clips\\thanks-mommy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-can-t-be-true",
+  "line": "That can't be true.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2132732584358768877",
+  "start": 53.92,
+  "end": 55.5,
+  "seconds": 1.58,
+  "file": "njfreact\\clips\\that-can-t-be-true.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-is-a-really-good-take-you-know",
+  "line": "That is a really good take, you know?",
+  "tags": [
+   "agree"
+  ],
+  "source": "2127829902582055248",
+  "start": 20.36,
+  "end": 22.36,
+  "seconds": 2.0,
+  "file": "njfreact\\clips\\that-is-a-really-good-take-you-know.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-is-ridiculous",
+  "line": "That is ridiculous.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2128006089094652403",
+  "start": 326.36,
+  "end": 327.94,
+  "seconds": 1.58,
+  "file": "njfreact\\clips\\that-is-ridiculous.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-was-a-joke-obviously",
+  "line": "That was a joke, obviously.",
+  "tags": [
+   "funny"
+  ],
+  "source": "2130449152484188417",
+  "start": 176.02,
+  "end": 178.46,
+  "seconds": 2.44,
+  "file": "njfreact\\clips\\that-was-a-joke-obviously.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-ll-show-him",
+  "line": "That'll show him.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2130882870281752658",
+  "start": 176.48,
+  "end": 177.96,
+  "seconds": 1.48,
+  "file": "njfreact\\clips\\that-ll-show-him.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-a-good-idea",
+  "line": "That's a good idea",
+  "tags": [
+   "agree"
+  ],
+  "source": "2127628688804258214",
+  "start": 11.74,
+  "end": 13.22,
+  "seconds": 1.48,
+  "file": "njfreact\\clips\\that-s-a-good-idea.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-a-good-question",
+  "line": "That's a good question.",
+  "tags": [
+   "agree"
+  ],
+  "source": "2125824803001286933",
+  "start": 7.76,
+  "end": 9.02,
+  "seconds": 1.26,
+  "file": "njfreact\\clips\\that-s-a-good-question.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-a-joke",
+  "line": "That's a joke",
+  "tags": [
+   "funny"
+  ],
+  "source": "2131808533436133684",
+  "start": 21.24,
+  "end": 22.5,
+  "seconds": 1.26,
+  "file": "njfreact\\clips\\that-s-a-joke.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-about-as-bad-as-it-gets",
+  "line": "That's about as bad as it gets.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2128349937394205149",
+  "start": 120.72,
+  "end": 122.84,
+  "seconds": 2.12,
+  "file": "njfreact\\clips\\that-s-about-as-bad-as-it-gets.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-actually-crazy",
+  "line": "That's actually crazy.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2130537026315526643",
+  "start": 8.62,
+  "end": 10.34,
+  "seconds": 1.72,
+  "file": "njfreact\\clips\\that-s-actually-crazy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-awfully-presumptuous",
+  "line": "That's awfully presumptuous.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2128360752499282158",
+  "start": 15.82,
+  "end": 17.92,
+  "seconds": 2.1,
+  "file": "njfreact\\clips\\that-s-awfully-presumptuous.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-correct",
+  "line": "That's correct.",
+  "tags": [
+   "agree"
+  ],
+  "source": "2127643349457031636",
+  "start": 19.06,
+  "end": 19.98,
+  "seconds": 0.92,
+  "file": "njfreact\\clips\\that-s-correct.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-crazy",
+  "line": "That's crazy.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2125455917630288347",
+  "start": 131.78,
+  "end": 133.06,
+  "seconds": 1.28,
+  "file": "njfreact\\clips\\that-s-crazy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-fake",
+  "line": "That's fake.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2127997197648331015",
+  "start": 0.06,
+  "end": 1.14,
+  "seconds": 1.08,
+  "file": "njfreact\\clips\\that-s-fake.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-fine",
+  "line": "That's fine.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2127636618580468011",
+  "start": 79.22,
+  "end": 80.46,
+  "seconds": 1.24,
+  "file": "njfreact\\clips\\that-s-fine.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-how-i-feel",
+  "line": "That's how I feel.",
+  "tags": [
+   "agree"
+  ],
+  "source": "2130903849267609971",
+  "start": 27.66,
+  "end": 29.18,
+  "seconds": 1.52,
+  "file": "njfreact\\clips\\that-s-how-i-feel.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-how-life-works",
+  "line": "That's how life works.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2125114897256378495",
+  "start": 20.66,
+  "end": 22.44,
+  "seconds": 1.78,
+  "file": "njfreact\\clips\\that-s-how-life-works.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-how-the-world-works-bucko",
+  "line": "That's how the world works bucko",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2125466314622054742",
+  "start": 295.48,
+  "end": 298.48,
+  "seconds": 3.0,
+  "file": "njfreact\\clips\\that-s-how-the-world-works-bucko.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-just-made-up-nonsense",
+  "line": "That's just made up nonsense.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2127997197648331015",
+  "start": 3.4,
+  "end": 5.46,
+  "seconds": 2.06,
+  "file": "njfreact\\clips\\that-s-just-made-up-nonsense.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-not-how-life-works",
+  "line": "That's not how life works.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2132724005266502093",
+  "start": 87.7,
+  "end": 89.66,
+  "seconds": 1.96,
+  "file": "njfreact\\clips\\that-s-not-how-life-works.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-not-true",
+  "line": "That's not true.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2124606930392076321",
+  "start": 79.6,
+  "end": 80.88,
+  "seconds": 1.28,
+  "file": "njfreact\\clips\\that-s-not-true.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-perfectly-normal",
+  "line": "That's perfectly normal.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2131738883138457988",
+  "start": 205.56,
+  "end": 206.94,
+  "seconds": 1.38,
+  "file": "njfreact\\clips\\that-s-perfectly-normal.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-right",
+  "line": "That's right.",
+  "tags": [
+   "agree"
+  ],
+  "source": "2127634134550081635",
+  "start": 128.9,
+  "end": 130.06,
+  "seconds": 1.16,
+  "file": "njfreact\\clips\\that-s-right.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-the-part-that-i-really-don-t-get",
+  "line": "That's the part that I really don't get.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2132709872454242484",
+  "start": 97.1,
+  "end": 99.58,
+  "seconds": 2.48,
+  "file": "njfreact\\clips\\that-s-the-part-that-i-really-don-t-get.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-the-worst-thing-anybody-s-ever-seen",
+  "line": "That's the worst thing anybody's ever seen.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2128338313342042367",
+  "start": 149.7,
+  "end": 152.28,
+  "seconds": 2.58,
+  "file": "njfreact\\clips\\that-s-the-worst-thing-anybody-s-ever-seen.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-too-crazy-for-me",
+  "line": "That's too crazy for me.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2131246370342465679",
+  "start": 69.96,
+  "end": 72.02,
+  "seconds": 2.06,
+  "file": "njfreact\\clips\\that-s-too-crazy-for-me.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-what-it-is",
+  "line": "That's what it is.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2125450614142554206",
+  "start": 104.44,
+  "end": 105.88,
+  "seconds": 1.44,
+  "file": "njfreact\\clips\\that-s-what-it-is.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-why",
+  "line": "That's why.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2132294949026898417",
+  "start": 66.58,
+  "end": 67.42,
+  "seconds": 0.84,
+  "file": "njfreact\\clips\\that-s-why.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "the-broke-the-lame-the-weak",
+  "line": "The broke, the lame, the weak.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2132726375547347408",
+  "start": 74.78,
+  "end": 78.26,
+  "seconds": 3.48,
+  "file": "njfreact\\clips\\the-broke-the-lame-the-weak.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "the-guy-doesn-t-even-know-how-to-walk",
+  "line": "The guy doesn't even know how to walk.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2130900651517624417",
+  "start": 605.24,
+  "end": 607.32,
+  "seconds": 2.08,
+  "file": "njfreact\\clips\\the-guy-doesn-t-even-know-how-to-walk.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "there-s-no-good-excuse-for-it",
+  "line": "There's no good excuse for it.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2125094037212540952",
+  "start": 184.64,
+  "end": 186.58,
+  "seconds": 1.94,
+  "file": "njfreact\\clips\\there-s-no-good-excuse-for-it.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "there-s-no-way-that-s-true",
+  "line": "There's no way that's true.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2132732584358768877",
+  "start": 64.1,
+  "end": 65.72,
+  "seconds": 1.62,
+  "file": "njfreact\\clips\\there-s-no-way-that-s-true.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-ain-t-shit",
+  "line": "They ain't shit.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2128006089094652403",
+  "start": 347.54,
+  "end": 348.68,
+  "seconds": 1.14,
+  "file": "njfreact\\clips\\they-ain-t-shit.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-don-t-care",
+  "line": "They don't care.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2127201161480724830",
+  "start": 251.96,
+  "end": 253.24,
+  "seconds": 1.28,
+  "file": "njfreact\\clips\\they-don-t-care.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-re-all-bad",
+  "line": "They're all bad.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2125809497822363677",
+  "start": 128.44,
+  "end": 130.12,
+  "seconds": 1.68,
+  "file": "njfreact\\clips\\they-re-all-bad.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-re-just-dumb",
+  "line": "They're just dumb.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2127976632350871796",
+  "start": 114.36,
+  "end": 115.58,
+  "seconds": 1.22,
+  "file": "njfreact\\clips\\they-re-just-dumb.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-re-lying-to-you",
+  "line": "They're lying to you.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2128724129985810774",
+  "start": 91.0,
+  "end": 92.76,
+  "seconds": 1.76,
+  "file": "njfreact\\clips\\they-re-lying-to-you.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-re-no-good-for-nothing",
+  "line": "They're no good for nothing.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2130902012489556245",
+  "start": 3.12,
+  "end": 4.3,
+  "seconds": 1.18,
+  "file": "njfreact\\clips\\they-re-no-good-for-nothing.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-re-not-dolls-they-re-collectibles-you-idiot",
+  "line": "They're not dolls, they're collectibles, you idiot.",
+  "tags": [
+   "insult",
+   "funny"
+  ],
+  "source": "2128933481850032430",
+  "start": 0.06,
+  "end": 3.48,
+  "seconds": 3.42,
+  "file": "njfreact\\clips\\they-re-not-dolls-they-re-collectibles-you-idiot.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-re-whatever",
+  "line": "They're whatever.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2127976632350871796",
+  "start": 113.0,
+  "end": 114.42,
+  "seconds": 1.42,
+  "file": "njfreact\\clips\\they-re-whatever.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-ve-been-lying-to-you",
+  "line": "They've been lying to you.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2128724129985810774",
+  "start": 92.7,
+  "end": 94.54,
+  "seconds": 1.84,
+  "file": "njfreact\\clips\\they-ve-been-lying-to-you.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "this-is-a-really-big-deal",
+  "line": "This is a really big deal.",
+  "tags": [
+   "hype"
+  ],
+  "source": "2128718474705068444",
+  "start": 9.78,
+  "end": 11.52,
+  "seconds": 1.74,
+  "file": "njfreact\\clips\\this-is-a-really-big-deal.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "this-is-a-really-good-take-you-know",
+  "line": "This is a really good take, you know?",
+  "tags": [
+   "agree"
+  ],
+  "source": "2127646120147063248",
+  "start": 37.74,
+  "end": 39.78,
+  "seconds": 2.04,
+  "file": "njfreact\\clips\\this-is-a-really-good-take-you-know.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "this-is-actually-not-good-enough",
+  "line": "This is actually not good enough.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2130529377247195292",
+  "start": 276.04,
+  "end": 278.24,
+  "seconds": 2.2,
+  "file": "njfreact\\clips\\this-is-actually-not-good-enough.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "this-is-crazy",
+  "line": "This is crazy.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2127643349457031636",
+  "start": 261.56,
+  "end": 262.84,
+  "seconds": 1.28,
+  "file": "njfreact\\clips\\this-is-crazy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "this-is-indicative-of-a-very-bad-mindset",
+  "line": "This is indicative of a very bad mindset.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2132724005266502093",
+  "start": 23.54,
+  "end": 27.44,
+  "seconds": 3.9,
+  "file": "njfreact\\clips\\this-is-indicative-of-a-very-bad-mindset.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "toddlers-are-lame",
+  "line": "Toddlers are lame.",
+  "tags": [
+   "funny"
+  ],
+  "source": "2127998114544202049",
+  "start": 5.58,
+  "end": 7.16,
+  "seconds": 1.58,
+  "file": "njfreact\\clips\\toddlers-are-lame.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "too-damn-bad",
+  "line": "Too damn bad.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2126520385718108236",
+  "start": 168.46,
+  "end": 169.8,
+  "seconds": 1.34,
+  "file": "njfreact\\clips\\too-damn-bad.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "turn-the-other-cheek-hello",
+  "line": "Turn the other cheek, hello.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2125713237559988267",
+  "start": 7.54,
+  "end": 9.46,
+  "seconds": 1.92,
+  "file": "njfreact\\clips\\turn-the-other-cheek-hello.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "wait-why-is-that-yikes",
+  "line": "Wait, why is that yikes?",
+  "tags": [
+   "question"
+  ],
+  "source": "2124604138940236124",
+  "start": 81.58,
+  "end": 83.22,
+  "seconds": 1.64,
+  "file": "njfreact\\clips\\wait-why-is-that-yikes.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "wake-the-fuck-up",
+  "line": "Wake the fuck up.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2128724129985810774",
+  "start": 252.44,
+  "end": 253.76,
+  "seconds": 1.32,
+  "file": "njfreact\\clips\\wake-the-fuck-up.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "we-re-not-fucking-around",
+  "line": "We're not fucking around.",
+  "tags": [
+   "hype"
+  ],
+  "source": "2128710173971902654",
+  "start": 219.2,
+  "end": 220.86,
+  "seconds": 1.66,
+  "file": "njfreact\\clips\\we-re-not-fucking-around.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "we-re-waiting-for-it",
+  "line": "We're waiting for it.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2130030050921845189",
+  "start": 1747.54,
+  "end": 1748.5,
+  "seconds": 0.96,
+  "file": "njfreact\\clips\\we-re-waiting-for-it.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-a-coincidence",
+  "line": "What a coincidence.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2125447652049559602",
+  "start": 331.96,
+  "end": 333.3,
+  "seconds": 1.34,
+  "file": "njfreact\\clips\\what-a-coincidence.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-are-you-gonna-do",
+  "line": "What are you gonna do?",
+  "tags": [
+   "dismiss",
+   "question"
+  ],
+  "source": "2125466314622054742",
+  "start": 598.08,
+  "end": 599.62,
+  "seconds": 1.54,
+  "file": "njfreact\\clips\\what-are-you-gonna-do.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-do-you-have-to-say-for-yourself",
+  "line": "What do you have to say for yourself?",
+  "tags": [
+   "question"
+  ],
+  "source": "2130030050921845189",
+  "start": 260.32,
+  "end": 262.18,
+  "seconds": 1.86,
+  "file": "njfreact\\clips\\what-do-you-have-to-say-for-yourself.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-gives",
+  "line": "What gives?",
+  "tags": [
+   "question"
+  ],
+  "source": "2132297730563420362",
+  "start": 9.48,
+  "end": 10.42,
+  "seconds": 0.94,
+  "file": "njfreact\\clips\\what-gives.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-happened-to-everybody",
+  "line": "What happened to everybody?",
+  "tags": [
+   "disbelief",
+   "question"
+  ],
+  "source": "2125805281506652369",
+  "start": 12.98,
+  "end": 14.82,
+  "seconds": 1.84,
+  "file": "njfreact\\clips\\what-happened-to-everybody.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-have-you-been-right-about-with-anything",
+  "line": "What have you been right about with anything?",
+  "tags": [
+   "insult",
+   "question"
+  ],
+  "source": "2130030050921845189",
+  "start": 889.14,
+  "end": 892.12,
+  "seconds": 2.98,
+  "file": "njfreact\\clips\\what-have-you-been-right-about-with-anything.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-is-telling-the-truth-not-allowed-anymore",
+  "line": "What is telling the truth not allowed anymore?",
+  "tags": [
+   "annoyed",
+   "question"
+  ],
+  "source": "2132727373674291219",
+  "start": 120.86,
+  "end": 123.76,
+  "seconds": 2.9,
+  "file": "njfreact\\clips\\what-is-telling-the-truth-not-allowed-anymore.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-the-fuck-are-you-even-talking-about",
+  "line": "What the fuck are you even talking about?",
+  "tags": [
+   "disbelief",
+   "question"
+  ],
+  "source": "2131481541142536452",
+  "start": 234.66,
+  "end": 236.58,
+  "seconds": 1.92,
+  "file": "njfreact\\clips\\what-the-fuck-are-you-even-talking-about.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-the-heck",
+  "line": "What the heck?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2127998114544202049",
+  "start": 138.82,
+  "end": 139.92,
+  "seconds": 1.1,
+  "file": "njfreact\\clips\\what-the-heck.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-were-you-thinking",
+  "line": "What were you thinking?",
+  "tags": [
+   "disbelief",
+   "question"
+  ],
+  "source": "2126466792839434546",
+  "start": 188.16,
+  "end": 189.74,
+  "seconds": 1.58,
+  "file": "njfreact\\clips\\what-were-you-thinking.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-would-be-the-evidence-for-that",
+  "line": "What would be the evidence for that?",
+  "tags": [
+   "question"
+  ],
+  "source": "2130030050921845189",
+  "start": 774.2,
+  "end": 776.16,
+  "seconds": 1.96,
+  "file": "njfreact\\clips\\what-would-be-the-evidence-for-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-year-is-it",
+  "line": "What year is it?",
+  "tags": [
+   "disbelief",
+   "question"
+  ],
+  "source": "2128737708151566746",
+  "start": 33.44,
+  "end": 35.14,
+  "seconds": 1.7,
+  "file": "njfreact\\clips\\what-year-is-it.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-s-going-on-with-that-guy",
+  "line": "What's going on with that guy?",
+  "tags": [
+   "disbelief",
+   "question"
+  ],
+  "source": "2125451504131911803",
+  "start": 253.3,
+  "end": 254.92,
+  "seconds": 1.62,
+  "file": "njfreact\\clips\\what-s-going-on-with-that-guy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-s-going-what-s-this-guy-even-stand-for",
+  "line": "What's going, what's this guy even stand for?",
+  "tags": [
+   "insult",
+   "question"
+  ],
+  "source": "2127998114544202049",
+  "start": 144.9,
+  "end": 147.48,
+  "seconds": 2.58,
+  "file": "njfreact\\clips\\what-s-going-what-s-this-guy-even-stand-for.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-s-he-talking-about",
+  "line": "What's he talking about?",
+  "tags": [
+   "disbelief",
+   "question"
+  ],
+  "source": "2125823453517484152",
+  "start": 124.64,
+  "end": 125.88,
+  "seconds": 1.24,
+  "file": "njfreact\\clips\\what-s-he-talking-about.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-s-the-problem",
+  "line": "What's the problem?",
+  "tags": [
+   "question"
+  ],
+  "source": "2128357624374858198",
+  "start": 136.84,
+  "end": 138.36,
+  "seconds": 1.52,
+  "file": "njfreact\\clips\\what-s-the-problem.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "whatever-that-means",
+  "line": "Whatever that means.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2130543661691887767",
+  "start": 4.8,
+  "end": 6.1,
+  "seconds": 1.3,
+  "file": "njfreact\\clips\\whatever-that-means.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "whatever-the-fuck-that-even-means",
+  "line": "Whatever the fuck that even means.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2130030050921845189",
+  "start": 936.74,
+  "end": 939.72,
+  "seconds": 2.98,
+  "file": "njfreact\\clips\\whatever-the-fuck-that-even-means.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "whatever",
+  "line": "Whatever.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132725612452434137",
+  "start": 298.44,
+  "end": 299.44,
+  "seconds": 1.0,
+  "file": "njfreact\\clips\\whatever.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "why-is-that",
+  "line": "Why is that?",
+  "tags": [
+   "question"
+  ],
+  "source": "2125094037212540952",
+  "start": 144.5,
+  "end": 145.8,
+  "seconds": 1.3,
+  "file": "njfreact\\clips\\why-is-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "why-not",
+  "line": "Why not?",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2132725612452434137",
+  "start": 28.04,
+  "end": 29.46,
+  "seconds": 1.42,
+  "file": "njfreact\\clips\\why-not.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "why",
+  "line": "Why?",
+  "tags": [
+   "question"
+  ],
+  "source": "2125810761373221153",
+  "start": 141.5,
+  "end": 142.8,
+  "seconds": 1.3,
+  "file": "njfreact\\clips\\why.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "wow-oh-my-gosh-amazing",
+  "line": "Wow, oh my gosh, amazing.",
+  "tags": [
+   "hype"
+  ],
+  "source": "2131262811489882211",
+  "start": 57.16,
+  "end": 59.72,
+  "seconds": 2.56,
+  "file": "njfreact\\clips\\wow-oh-my-gosh-amazing.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "yeah-absolutely",
+  "line": "Yeah, absolutely.",
+  "tags": [
+   "agree"
+  ],
+  "source": "2131481541142536452",
+  "start": 46.66,
+  "end": 47.78,
+  "seconds": 1.12,
+  "file": "njfreact\\clips\\yeah-absolutely.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "yeah-no-shit-retard-we-all-hate-him",
+  "line": "Yeah, no shit, retard, we all hate him.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2131262811489882211",
+  "start": 40.48,
+  "end": 43.88,
+  "seconds": 3.4,
+  "file": "njfreact\\clips\\yeah-no-shit-retard-we-all-hate-him.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "yeah-that-s-going-to-go-really-well",
+  "line": "Yeah, that's going to go really well.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2125101218624397413",
+  "start": 65.16,
+  "end": 67.16,
+  "seconds": 2.0,
+  "file": "njfreact\\clips\\yeah-that-s-going-to-go-really-well.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "you-fucking-loser",
+  "line": "You fucking loser.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2132724005266502093",
+  "start": 360.6,
+  "end": 362.36,
+  "seconds": 1.76,
+  "file": "njfreact\\clips\\you-fucking-loser.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "you-have-fun-over-there-i-don-t",
+  "line": "You have fun over there, I don't.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2129346765648511220",
+  "start": 203.58,
+  "end": 205.84,
+  "seconds": 2.26,
+  "file": "njfreact\\clips\\you-have-fun-over-there-i-don-t.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "you-know-what-you-re-doing",
+  "line": "You know what you're doing?",
+  "tags": [
+   "question"
+  ],
+  "source": "2127633027606151168",
+  "start": 152.34,
+  "end": 153.54,
+  "seconds": 1.2,
+  "file": "njfreact\\clips\\you-know-what-you-re-doing.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "you-know-what-s-funny",
+  "line": "You know what's funny?",
+  "tags": [
+   "funny"
+  ],
+  "source": "2126466792839434546",
+  "start": 8.04,
+  "end": 9.24,
+  "seconds": 1.2,
+  "file": "njfreact\\clips\\you-know-what-s-funny.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "you-know-whatever",
+  "line": "You know, whatever.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2127634134550081635",
+  "start": 49.32,
+  "end": 51.28,
+  "seconds": 1.96,
+  "file": "njfreact\\clips\\you-know-whatever.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "you-need-to-get-over-yourself",
+  "line": "You need to get over yourself.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2132724005266502093",
+  "start": 146.52,
+  "end": 148.06,
+  "seconds": 1.54,
+  "file": "njfreact\\clips\\you-need-to-get-over-yourself.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "you-re-better-off-over-there",
+  "line": "You're better off over there.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2130030050921845189",
+  "start": 974.98,
+  "end": 976.98,
+  "seconds": 2.0,
+  "file": "njfreact\\clips\\you-re-better-off-over-there.mp4",
+  "caption": false,
+  "vertical": false
  }
 ]
