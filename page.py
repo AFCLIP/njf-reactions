@@ -66,7 +66,7 @@ def build():
     moods = [(k, v[0], sum(k in r["m"] for r in rows)) for k, v in MOODS.items()]
     moods = [m for m in moods if m[2]]
     extras = [(k, lab, sum(k in r["x"] for r in rows)) for k, lab in
-              (("clean", "Clean"), ("explicit", "Explicit"), ("question", "Question"), ("quick", "Under 1.5 s"), ("vertical", "Vertical"))]
+              (("clean", "Clean"), ("explicit", "Explicit"), ("quick", "Under 1.5 s"), ("vertical", "Vertical"))]
     extras = [e for e in extras if e[2]]
     html = PAGE.replace("__DATA__", json.dumps(rows)).replace("__MOODS__", json.dumps(moods)).replace("__EXTRAS__", json.dumps(extras))
     open(os.path.join(HERE, "index.html"), "w", encoding="utf-8").write(html)
