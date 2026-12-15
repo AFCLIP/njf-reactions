@@ -24,6 +24,10 @@ MOODS = {
     "told-you": ("Told you", "am i wrong right told you"),
     "relief": ("Relief", "glad finally gone good riddance"),
     "funny": ("Funny", "lol funny hilarious laugh"),
+    "agree": ("Agree", "yes true right correct exactly facts based"),
+    "question": ("Questions", "why what how huh explain"),
+    "hype": ("Hype", "lets go fire win hype amazing"),
+    "thanks": ("Thanks", "thank you thanks appreciate good job"),
 }
 
 
