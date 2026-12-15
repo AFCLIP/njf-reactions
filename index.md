@@ -367,6 +367,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [losers-that-don-t-get-it](clips/losers-that-don-t-get-it.mp4) | losers that don't get it. | 2.0s | insult | [2131951361298473044](https://x.com/asukagrypr/status/2131951361298473044) 0:27.30 |
 | [losing-mentality](clips/losing-mentality.mp4) | Losing mentality. | 1.6s | insult | [2130030050921845189](https://x.com/asukagrypr/status/2130030050921845189) 29:33.56 |
 | [my-job-is-like-babysitting-idiots](clips/my-job-is-like-babysitting-idiots.mp4) | My job is like babysitting idiots. | 3.7s | insult, funny | [2129346765648511220](https://x.com/asukagrypr/status/2129346765648511220) 2:42.06 |
+| [no-balls-no-penis](clips/no-balls-no-penis.mp4) | No balls. No balls. You have no penis and no balls. | 5.8s | insult, funny | upload 0:00.00 |
 | [no-courage](clips/no-courage.mp4) | No courage. | 1.2s | insult | [2130030050921845189](https://x.com/asukagrypr/status/2130030050921845189) 25:33.76 |
 | [no-you-re-not-in-charge-here-anymore](clips/no-you-re-not-in-charge-here-anymore.mp4) | No, you're not in charge here anymore. | 2.5s | insult | [2128006089094652403](https://x.com/asukagrypr/status/2128006089094652403) 7:20.70 |
 | [okay-then-you-just-don-t-get-it](clips/okay-then-you-just-don-t-get-it.mp4) | Okay, then you just don't get it. | 2.2s | insult | [2132294949026898417](https://x.com/asukagrypr/status/2132294949026898417) 1:29.00 |
