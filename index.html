@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NJF Reactions</title>
+<style>
+:root{--bg:#0b0c10;--panel:#14161c;--tile:#191c23;--line:#262a33;--text:#eceef2;--dim:#8a909c;--red:#e0313b;--blue:#3d6df2}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.4 "Segoe UI",system-ui,-apple-system,sans-serif}
+header{position:sticky;top:0;z-index:5;background:rgba(11,12,16,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{max-width:1320px;margin:0 auto;padding:14px 22px;display:flex;gap:14px;align-items:center}
+.logo{font-weight:800;letter-spacing:.04em;font-size:19px;white-space:nowrap}.logo b{color:var(--red)}
+.search{flex:1;display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:0 14px;height:46px}
+.search:focus-within{border-color:#3b4150}
+.search input{flex:1;background:none;border:0;outline:0;color:var(--text);font-size:15px;height:100%}
+.search svg{flex:none;opacity:.55}
+select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:12px;height:46px;padding:0 12px;font-size:14px}
+.chips{max-width:1320px;margin:0 auto;padding:0 22px 14px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--dim);border-radius:999px;padding:6px 13px;font-size:13px;cursor:pointer;user-select:none}
+.chip span{opacity:.6;margin-left:5px}.chip:hover{color:var(--text)}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff}.chip.on span{opacity:.85}
+.chip.x.on{background:var(--blue);border-color:var(--blue)}
+.sep{width:1px;background:var(--line);margin:0 4px}
+main{max-width:1320px;margin:0 auto;padding:22px}
+h1{font-size:20px;margin:0 0 4px}.sub{color:var(--dim);font-size:13px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--tile);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
+.card:hover{border-color:#3b4150;transform:translateY(-2px)}
+.thumb{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer}
+.thumb img,.thumb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb video{opacity:0;transition:opacity .12s}.card.live .thumb video{opacity:1}
+.len{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.75);font-size:12px;padding:2px 7px;border-radius:6px}
+.play{position:absolute;left:8px;bottom:8px;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.7);display:grid;place-items:center}
+.card.sound .play{background:var(--red)}
+.body{padding:11px 13px 6px;flex:1}
+.quote{font-weight:600;font-size:15px;margin:0 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:6px;padding:1px 7px;cursor:pointer}
+.tag:hover{color:var(--text)}
+.acts{display:flex;border-top:1px solid var(--line)}
+.acts a,.acts button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:38px;background:none;border:0;color:var(--dim);font:13px inherit;cursor:pointer;text-decoration:none}
+.acts a+button,.acts button+button,.acts button+a,.acts a+a{border-left:1px solid var(--line)}
+.acts a:hover,.acts button:hover{color:var(--text);background:#1f232b}
+.empty{color:var(--dim);padding:40px 0;text-align:center;display:none}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);opacity:0;background:#fff;color:#000;padding:9px 16px;border-radius:10px;font-weight:600;font-size:14px;transition:.2s;pointer-events:none}
+.toast.on{opacity:1;transform:translateX(-50%)}
+@media(max-width:640px){.bar{flex-wrap:wrap}.logo{width:100%}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}}
+</style></head><body>
+<header>
+ <div class="bar">
+  <div class="logo">NJF <b>REACTIONS</b></div>
+  <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+   <input id="q" placeholder="Search what he says, or a mood: idiot, who cares, wtf..." autocomplete="off" autofocus></label>
+  <select id="sort"><option value="new">Newest</option><option value="az">A to Z</option><option value="short">Shortest</option><option value="long">Longest</option></select>
+ </div>
+ <div class="chips" id="chips"></div>
+</header>
+<main>
+ <h1 id="count"></h1><p class="sub">Hover to preview, click to play with sound. Download saves the clip, Copy copies the line.</p>
+ <div class="grid" id="grid"></div><div class="empty" id="empty">Nothing matches. Try another word or clear the filters.</div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const DATA=[{"n": "just-shut-the-fuck-up", "l": "Just shut the fuck up.", "s": 1.7, "m": ["shut-up"], "x": ["explicit"], "k": "stfu shut up be quiet quiet silence", "o": 0, "src": "https://x.com/asukagrypr/status/2130906856994595026"}, {"n": "why-dont-you-just-shut-the-fuck-up", "l": "Why don't you just shut the fuck up?", "s": 1.7, "m": ["shut-up"], "x": ["explicit", "question"], "k": "stfu shut up be quiet quiet silence", "o": 1, "src": "https://x.com/asukagrypr/status/2125470535853421032"}, {"n": "shut-up-shut-up-shut-up", "l": "Shut up. Shut up. Shut up.", "s": 5.9, "m": ["shut-up"], "x": ["clean"], "k": "stfu shut up be quiet quiet silence", "o": 2, "src": "https://x.com/asukagrypr/status/2130906856994595026"}, {"n": "shut-up-shut-up", "l": "Shut up. Shut up.", "s": 2.5, "m": ["shut-up"], "x": ["clean"], "k": "stfu shut up be quiet quiet silence", "o": 3, "src": "https://x.com/asukagrypr/status/2128344968918114810"}, {"n": "who-cares", "l": "Who cares?", "s": 0.7, "m": ["dismiss"], "x": ["clean", "question", "quick"], "k": "who cares idc whatever dismiss cope nobody", "o": 4, "src": "https://x.com/asukagrypr/status/2125825662212817146"}, {"n": "who-cares-2", "l": "Who cares?", "s": 1.4, "m": ["dismiss"], "x": ["clean", "question", "quick"], "k": "who cares idc whatever dismiss cope nobody", "o": 5, "src": "https://x.com/asukagrypr/status/2125807368336454131"}, {"n": "nobody-cares", "l": "But nobody cares.", "s": 1.8, "m": ["dismiss"], "x": ["clean"], "k": "who cares idc whatever dismiss cope nobody", "o": 6, "src": "https://x.com/asukagrypr/status/2130449152484188417"}, {"n": "i-dont-care-at-all-about-you", "l": "No, again, I don't care at all about you.", "s": 1.9, "m": ["dismiss"], "x": ["clean"], "k": "who cares idc whatever dismiss cope nobody", "o": 7, "src": "https://x.com/asukagrypr/status/2124601595468153327"}, {"n": "thats-too-bad", "l": "Well, then that's too bad.", "s": 1.7, "m": ["dismiss"], "x": ["clean"], "k": "who cares idc whatever dismiss cope nobody", "o": 8, "src": "https://x.com/asukagrypr/status/2130900651517624417"}, {"n": "by-definition-its-a-cope", "l": "By definition, it's a cope.", "s": 2.3, "m": ["dismiss"], "x": ["clean"], "k": "who cares idc whatever dismiss cope nobody", "o": 9, "src": "https://x.com/asukagrypr/status/2128357624374858198"}, {"n": "youre-a-pussy-dude", "l": "You're a pussy, dude.", "s": 1.3, "m": ["insult"], "x": ["explicit", "quick"], "k": "idiot dumb stupid moron loser roast", "o": 10, "src": "https://x.com/asukagrypr/status/2130905844267262355"}, {"n": "fucking-idiot", "l": "Fucking idiot.", "s": 1.1, "m": ["insult"], "x": ["explicit", "quick"], "k": "idiot dumb stupid moron loser roast", "o": 11, "src": "https://x.com/asukagrypr/status/2127897671851770082"}, {"n": "you-fucking-idiot", "l": "You fucking idiot.", "s": 1.4, "m": ["insult"], "x": ["explicit", "quick"], "k": "idiot dumb stupid moron loser roast", "o": 12, "src": "https://x.com/asukagrypr/status/2128006089094652403"}, {"n": "you-idiot", "l": "You idiot.", "s": 1.6, "m": ["insult"], "x": ["clean"], "k": "idiot dumb stupid moron loser roast", "o": 13, "src": "https://x.com/asukagrypr/status/2130030050921845189"}, {"n": "the-guys-an-idiot", "l": "The guy's an idiot.", "s": 1.0, "m": ["insult"], "x": ["clean", "quick"], "k": "idiot dumb stupid moron loser roast", "o": 14, "src": "https://x.com/asukagrypr/status/2128735316777591174"}, {"n": "pathological-liar", "l": "Pathological liar.", "s": 1.3, "m": ["insult"], "x": ["clean", "quick"], "k": "idiot dumb stupid moron loser roast", "o": 15, "src": "https://x.com/asukagrypr/status/2128006089094652403"}, {"n": "fuck-you", "l": "Fuck you.", "s": 1.3, "m": ["insult"], "x": ["explicit", "quick"], "k": "idiot dumb stupid moron loser roast", "o": 16, "src": "https://x.com/asukagrypr/status/2128366895657369659"}, {"n": "fuck-you-get-it-together", "l": "If that's you, fuck you, get it together.", "s": 3.3, "m": ["insult"], "x": ["explicit"], "k": "idiot dumb stupid moron loser roast", "o": 17, "src": "https://x.com/asukagrypr/status/2125114897256378495"}, {"n": "grow-up-grow-up", "l": "It's like, grow up, grow up.", "s": 3.5, "m": ["insult"], "x": ["clean"], "k": "idiot dumb stupid moron loser roast", "o": 18, "src": "https://x.com/asukagrypr/status/2125114897256378495"}, {"n": "get-it-together-now", "l": "Get it together now.", "s": 2.5, "m": ["insult"], "x": ["clean"], "k": "idiot dumb stupid moron loser roast", "o": 19, "src": "https://x.com/asukagrypr/status/2128709710195081640"}, {"n": "what-are-you-talking-about", "l": "What are you talking about?", "s": 1.6, "m": ["disbelief"], "x": ["clean", "question"], "k": "wtf crazy insane huh what really", "o": 20, "src": "https://x.com/asukagrypr/status/2128360752499282158"}, {"n": "what-the-fuck", "l": "What the fuck?", "s": 1.0, "m": ["disbelief"], "x": ["explicit", "question", "quick"], "k": "wtf crazy insane huh what really", "o": 21, "src": "https://x.com/asukagrypr/status/2127643349457031636"}, {"n": "are-you-insane", "l": "Are you insane?", "s": 1.5, "m": ["disbelief"], "x": ["clean", "question"], "k": "wtf crazy insane huh what really", "o": 22, "src": "https://x.com/asukagrypr/status/2127897671851770082"}, {"n": "yeah-thats-crazy", "l": "Yeah, that's crazy.", "s": 1.3, "m": ["disbelief"], "x": ["clean", "quick"], "k": "wtf crazy insane huh what really", "o": 23, "src": "https://x.com/asukagrypr/status/2130537026315526643"}, {"n": "thats-ridiculous", "l": "That's ridiculous.", "s": 1.3, "m": ["disbelief"], "x": ["clean", "quick"], "k": "wtf crazy insane huh what really", "o": 24, "src": "https://x.com/asukagrypr/status/2130902012489556245"}, {"n": "yeah-thats-hilarious", "l": "Yeah, that's hilarious.", "s": 1.4, "m": ["sarcasm"], "x": ["clean", "quick"], "k": "lol sure hilarious funny mind blown", "o": 25, "src": "https://x.com/asukagrypr/status/2130905844267262355"}, {"n": "am-i-wrong", "l": "Am I wrong?", "s": 1.2, "m": ["told-you"], "x": ["clean", "question", "quick"], "k": "am i wrong right told you", "o": 26, "src": "https://x.com/asukagrypr/status/2127643349457031636"}, {"n": "tell-me-im-wrong", "l": "I said, tell me I'm wrong.", "s": 1.6, "m": ["told-you"], "x": ["clean"], "k": "am i wrong right told you", "o": 27, "src": "https://x.com/asukagrypr/status/2129346765648511220"}, {"n": "youre-blowing-my-mind-dude", "l": "Well, you're blowing my mind, dude. This is crazy.", "s": 2.7, "m": ["sarcasm"], "x": ["clean"], "k": "lol sure hilarious funny mind blown", "o": 28, "src": "https://x.com/asukagrypr/status/2130902336721887466"}, {"n": "shut-the-fuck-up-2", "l": "Shut the fuck up.", "s": 1.5, "m": ["shut-up"], "x": ["explicit", "quick"], "k": "stfu shut up be quiet quiet silence", "o": 29, "src": "https://x.com/asukagrypr/status/2127643349457031636"}, {"n": "shut-the-fuck-up-2-v-cap", "l": "Shut the fuck up.", "s": 1.5, "m": ["shut-up"], "x": ["explicit", "quick", "vertical"], "k": "stfu shut up be quiet quiet silence", "o": 30, "src": "https://x.com/asukagrypr/status/2127643349457031636"}, {"n": "dude-please", "l": "Dude, please.", "s": 1.8, "m": ["dismiss"], "x": ["clean"], "k": "who cares idc whatever dismiss cope nobody", "o": 31, "src": "https://x.com/asukagrypr/status/2127643349457031636"}, {"n": "purposely-ignorant-or-just-retarded", "l": "Is he purposely ignorant or just retarded?", "s": 1.8, "m": ["insult"], "x": ["explicit", "question"], "k": "idiot dumb stupid moron loser roast", "o": 32, "src": "https://x.com/asukagrypr/status/2130906856994595026"}, {"n": "that-is-retarded", "l": "That is retarded.", "s": 1.4, "m": ["insult"], "x": ["explicit", "quick"], "k": "idiot dumb stupid moron loser roast", "o": 33, "src": "https://x.com/asukagrypr/status/2129346765648511220"}, {"n": "if-you-really-are-retarded", "l": "How to win friends and influence people if you really are retarded.", "s": 3.4, "m": ["insult"], "x": ["explicit"], "k": "idiot dumb stupid moron loser roast", "o": 34, "src": "https://x.com/asukagrypr/status/2125823453517484152"}, {"n": "just-give-me-a-break", "l": "Just give me a break.", "s": 1.0, "m": ["annoyed"], "x": ["clean", "quick"], "k": "stop enough tired sick break annoying", "o": 35, "src": "https://x.com/asukagrypr/status/2128006856933278119"}, {"n": "i-mean-give-me-a-break", "l": "I mean, give me a break.", "s": 1.1, "m": ["annoyed"], "x": ["clean", "quick"], "k": "stop enough tired sick break annoying", "o": 36, "src": "https://x.com/asukagrypr/status/2125094037212540952"}, {"n": "im-so-sick-of-these-people", "l": "I'm so sick of these people.", "s": 1.4, "m": ["annoyed"], "x": ["clean", "quick"], "k": "stop enough tired sick break annoying", "o": 37, "src": "https://x.com/asukagrypr/status/2130030050921845189"}, {"n": "enough-already", "l": "Enough already.", "s": 1.1, "m": ["annoyed"], "x": ["clean", "quick"], "k": "stop enough tired sick break annoying", "o": 38, "src": "https://x.com/asukagrypr/status/2128344968918114810"}, {"n": "just-stop-with-that", "l": "Just stop with that.", "s": 1.8, "m": ["annoyed"], "x": ["clean"], "k": "stop enough tired sick break annoying", "o": 39, "src": "https://x.com/asukagrypr/status/2128344968918114810"}, {"n": "just-stop", "l": "Just stop.", "s": 1.6, "m": ["annoyed"], "x": ["clean"], "k": "stop enough tired sick break annoying", "o": 40, "src": "https://x.com/asukagrypr/status/2125461310137872864"}, {"n": "can-we-just-stop", "l": "Can we just stop?", "s": 1.9, "m": ["annoyed"], "x": ["clean", "question"], "k": "stop enough tired sick break annoying", "o": 41, "src": "https://x.com/asukagrypr/status/2127633027606151168"}, {"n": "its-just-too-annoying", "l": "What, but it's just too annoying.", "s": 1.9, "m": ["annoyed"], "x": ["clean"], "k": "stop enough tired sick break annoying", "o": 42, "src": "https://x.com/asukagrypr/status/2125461310137872864"}, {"n": "im-so-tired", "l": "I'm so tired.", "s": 1.5, "m": ["annoyed"], "x": ["clean"], "k": "stop enough tired sick break annoying", "o": 43, "src": "https://x.com/asukagrypr/status/2125114897256378495"}, {"n": "finally-on-its-way-out", "l": "I'm glad to see that it's finally on its way out.", "s": 3.1, "m": ["relief"], "x": ["clean"], "k": "glad finally gone good riddance", "o": 44, "src": "https://x.com/asukagrypr/status/2125813351049740560"}, {"n": "is-it-just-me-or-is-it-getting-dumber", "l": "Is it just me or is it getting dumber?", "s": 2.4, "m": ["annoyed"], "x": ["clean", "question"], "k": "stop enough tired sick break annoying", "o": 45, "src": "https://x.com/asukagrypr/status/2131262811489882211"}, {"n": "every-single-one-of-these-is-trash", "l": "Every single one of these is trash.", "s": 3.6, "m": ["insult"], "x": ["clean"], "k": "idiot dumb stupid moron loser roast", "o": 46, "src": "https://x.com/asukagrypr/status/2131262811489882211"}, {"n": "theyre-all-stupid-each-stupider", "l": "They're all stupid, every single one and each stupider than the last.", "s": 6.2, "m": ["insult"], "x": ["clean"], "k": "idiot dumb stupid moron loser roast", "o": 47, "src": "https://x.com/asukagrypr/status/2131262811489882211"}, {"n": "how-are-you-people-real", "l": "How are you people real?", "s": 2.3, "m": ["disbelief"], "x": ["clean", "question"], "k": "wtf crazy insane huh what really", "o": 48, "src": "https://x.com/asukagrypr/status/2131265207595073736"}, {"n": "do-you-know-who-i-am", "l": "Do you know who I am?", "s": 2.1, "m": ["sarcasm"], "x": ["clean", "question"], "k": "lol sure hilarious funny mind blown", "o": 49, "src": "https://x.com/asukagrypr/status/2131265207595073736"}, {"n": "it-doesnt-even-make-any-sense", "l": "It doesn't even make any sense.", "s": 2.0, "m": ["disbelief"], "x": ["clean"], "k": "wtf crazy insane huh what really", "o": 50, "src": "https://x.com/asukagrypr/status/2131246011427537246"}, {"n": "thats-just-retarded", "l": "That's just retarded.", "s": 1.6, "m": ["insult"], "x": ["explicit"], "k": "idiot dumb stupid moron loser roast", "o": 51, "src": "https://x.com/asukagrypr/status/2131246011427537246"}, {"n": "everybodys-lost-their-minds", "l": "Everybody's just totally lost their minds.", "s": 2.4, "m": ["disbelief"], "x": ["clean"], "k": "wtf crazy insane huh what really", "o": 52, "src": "https://x.com/asukagrypr/status/2131246370342465679"}], MOODS=[["shut-up", "Shut up", 6], ["insult", "Insult", 16], ["dismiss", "Don't care", 7], ["disbelief", "Disbelief", 8], ["annoyed", "Annoyed", 10], ["sarcasm", "Sarcasm", 3], ["told-you", "Told you", 2], ["relief", "Relief", 1]], EXTRAS=[["clean", "Clean", 39], ["explicit", "Explicit", 14], ["question", "Question", 12], ["quick", "Under 1.5 s", 20], ["vertical", "Vertical", 1]];
+const LABEL=Object.fromEntries([...MOODS,...EXTRAS].map(m=>[m[0],m[1]]));
+const on=new Set(), $=id=>document.getElementById(id);
+const ICON={dl:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>',
+ cp:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>',
+ src:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
+ play:'<svg width="12" height="12" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg>'};
+function chips(){
+ const c=$("chips"); c.innerHTML="";
+ const add=(k,lab,n,x)=>{const e=document.createElement("div");e.className="chip"+(x?" x":"")+(on.has(k)?" on":"");e.innerHTML=lab+"<span>"+n+"</span>";e.onclick=()=>{on.has(k)?on.delete(k):on.add(k);chips();draw()};c.appendChild(e)};
+ const all=document.createElement("div");all.className="chip"+(on.size?"":" on");all.innerHTML="All<span>"+DATA.length+"</span>";all.onclick=()=>{on.clear();chips();draw()};c.appendChild(all);
+ MOODS.forEach(m=>add(m[0],m[1],m[2],0));
+ const s=document.createElement("div");s.className="sep";c.appendChild(s);
+ EXTRAS.forEach(m=>add(m[0],m[1],m[2],1));
+}
+function match(r,q){
+ const moods=[...on].filter(k=>MOODS.some(m=>m[0]==k)), ex=[...on].filter(k=>!MOODS.some(m=>m[0]==k));
+ if(moods.length&&!moods.some(k=>r.m.includes(k)))return false;
+ if(ex.some(k=>!r.x.includes(k)))return false;
+ if(!q)return true;
+ const hay=(r.l+" "+r.n.replace(/-/g," ")+" "+r.m.join(" ")+" "+r.k+" "+r.x.join(" ")).toLowerCase().replace(/[^a-z0-9 ]/g,"");
+ return q.toLowerCase().replace(/[^a-z0-9 ]/g,"").split(/\s+/).filter(Boolean).every(w=>hay.includes(w));
+}
+function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),1300)}
+let playing=null;
+function stop(){if(playing){const v=playing.querySelector("video");v.pause();v.currentTime=0;playing.classList.remove("live","sound");playing=null}}
+function card(r){
+ const d=document.createElement("div");d.className="card";
+ d.innerHTML=`<div class="thumb"><img loading="lazy" src="thumbs/${r.n}.jpg" alt=""><video preload="none" playsinline muted src="clips/${r.n}.mp4"></video>
+  <div class="play">${ICON.play}</div><div class="len">${r.s.toFixed(1)} s</div></div>
+  <div class="body"><p class="quote">&ldquo;${r.l}&rdquo;</p><div class="tags">${[...r.m,...r.x].map(t=>`<span class="tag" data-t="${t}">${LABEL[t]||t}</span>`).join("")}</div></div>
+  <div class="acts"><a href="clips/${r.n}.mp4" download="${r.n}.mp4">${ICON.dl}Download</a><button class="cp">${ICON.cp}Copy</button><a href="${r.src}" target="_blank" rel="noopener" title="The post it came from">${ICON.src}</a></div>`;
+ const v=d.querySelector("video"), th=d.querySelector(".thumb");
+ th.onmouseenter=()=>{if(playing&&playing!==d)stop();if(!d.classList.contains("sound")){v.muted=true;v.loop=true;v.play().catch(()=>{});d.classList.add("live");playing=d}};
+ th.onmouseleave=()=>{if(!d.classList.contains("sound"))stop()};
+ th.onclick=()=>{if(playing&&playing!==d)stop();v.loop=false;v.muted=false;v.currentTime=0;v.play().catch(()=>{});d.classList.add("live","sound");playing=d};
+ v.onended=()=>{d.classList.remove("sound");if(!th.matches(":hover"))stop();else{v.muted=true;v.loop=true;v.play().catch(()=>{})}};
+ d.querySelector(".cp").onclick=()=>{navigator.clipboard.writeText(r.l).then(()=>toast("Copied: "+r.l),()=>toast(r.l))};
+ d.querySelectorAll(".tag").forEach(t=>t.onclick=()=>{on.clear();on.add(t.dataset.t);chips();draw();scrollTo({top:0,behavior:"smooth"})});
+ return d;
+}
+const CARDS=new Map(DATA.map(r=>[r.n,card(r)]));
+function draw(){
+ stop();
+ const q=$("q").value.trim(), s=$("sort").value;
+ let rows=DATA.filter(r=>match(r,q));
+ rows.sort(s=="az"?(a,b)=>a.l.localeCompare(b.l):s=="short"?(a,b)=>a.s-b.s:s=="long"?(a,b)=>b.s-a.s:(a,b)=>b.o-a.o);
+ const g=$("grid");g.replaceChildren(...rows.map(r=>CARDS.get(r.n)));
+ $("count").textContent=`Reactions (${rows.length}${rows.length<DATA.length?" of "+DATA.length:""})`;
+ $("empty").style.display=rows.length?"none":"block";
+}
+$("q").oninput=draw;$("sort").onchange=draw;
+document.addEventListener("keydown",e=>{if(e.key=="/"&&document.activeElement!==$("q")){e.preventDefault();$("q").focus()}if(e.key=="Escape"){$("q").value="";on.clear();chips();draw()}});
+chips();draw();
+</script></body></html>
