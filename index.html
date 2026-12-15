@@ -4,7 +4,7 @@
 <style>
 :root{--bg:#0b0c10;--panel:#14161c;--tile:#191c23;--line:#262a33;--text:#eceef2;--dim:#8a909c;--red:#e0313b;--blue:#3d6df2}
 *{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.4 "Segoe UI",system-ui,-apple-system,sans-serif}
-header{position:sticky;top:0;z-index:5;background:rgba(11,12,16,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:5;background:#0b0c10;border-bottom:1px solid var(--line)}
 .bar{max-width:1320px;margin:0 auto;padding:14px 22px;display:flex;gap:14px;align-items:center}
 .logo{font-weight:800;letter-spacing:.04em;font-size:19px;white-space:nowrap}.logo b{color:var(--red)}
 .search{flex:1;display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:0 14px;height:46px}
@@ -21,7 +21,7 @@ select{background:var(--panel);color:var(--text);border:1px solid var(--line);bo
 main{max-width:1320px;margin:0 auto;padding:22px}
 h1{font-size:20px;margin:0 0 4px}.sub{color:var(--dim);font-size:13px;margin:0 0 18px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
-.card{background:var(--tile);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
+.card{content-visibility:auto;contain-intrinsic-size:auto 300px;background:var(--tile);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
 .card:hover{border-color:#3b4150;transform:translateY(-2px)}
 .thumb{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer}
 .thumb img,.thumb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -77,39 +77,45 @@ function match(r,q){
  const moods=[...on].filter(k=>MOODS.some(m=>m[0]==k)), ex=[...on].filter(k=>!MOODS.some(m=>m[0]==k));
  if(moods.length&&!moods.some(k=>r.m.includes(k)))return false;
  if(ex.some(k=>!r.x.includes(k)))return false;
- if(!q)return true;
- const hay=(r.l+" "+r.n.replace(/-/g," ")+" "+r.m.join(" ")+" "+r.k+" "+r.x.join(" ")).toLowerCase().replace(/[^a-z0-9 ]/g,"");
- return q.toLowerCase().replace(/[^a-z0-9 ]/g,"").split(/\s+/).filter(Boolean).every(w=>hay.includes(w));
+ if(!q.length)return true;
+ return q.every(w=>r.h.includes(w));
 }
 function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),1300)}
 let playing=null;
-function stop(){if(playing){const v=playing.querySelector("video");v.pause();v.currentTime=0;playing.classList.remove("live","sound");playing=null}}
+const VID=document.createElement("video");VID.playsInline=true;VID.muted=true;VID.preload="auto";
+function stop(){if(playing){const v=VID;v.pause();playing.classList.remove("live","sound");playing=null}}
 function card(r){
  const d=document.createElement("div");d.className="card";
- d.innerHTML=`<div class="thumb"><img loading="lazy" src="thumbs/${r.n}.jpg" alt=""><video preload="none" playsinline muted src="clips/${r.n}.mp4"></video>
+ d.innerHTML=`<div class="thumb"><img loading="lazy" decoding="async" width="320" height="180" src="t/${r.n}.webp" alt="">
   <div class="play">${ICON.play}</div><div class="len">${r.s.toFixed(1)} s</div></div>
   <div class="body"><p class="quote">&ldquo;${r.l}&rdquo;</p><div class="tags">${[...r.m,...r.x].map(t=>`<span class="tag" data-t="${t}">${LABEL[t]||t}</span>`).join("")}</div></div>
   <div class="acts"><a href="clips/${r.n}.mp4" download="${r.n}.mp4">${ICON.dl}Download</a><button class="cp">${ICON.cp}Copy</button><a href="${r.src}" target="_blank" rel="noopener" title="The post it came from">${ICON.src}</a></div>`;
- const v=d.querySelector("video"), th=d.querySelector(".thumb");
- th.onmouseenter=()=>{if(playing&&playing!==d)stop();if(!d.classList.contains("sound")){v.muted=true;v.loop=true;v.play().catch(()=>{});d.classList.add("live");playing=d}};
+ const th=d.querySelector(".thumb"), v=VID;
+ const take=()=>{if(v.parentNode!==th){v.removeAttribute("src");v.src="clips/"+r.n+".mp4";th.insertBefore(v,th.children[1]);v.onended=end}};
+ th.onmouseenter=()=>{if(playing&&playing!==d)stop();if(!d.classList.contains("sound")){take();v.muted=true;v.loop=true;v.play().catch(()=>{});d.classList.add("live");playing=d}};
  th.onmouseleave=()=>{if(!d.classList.contains("sound"))stop()};
- th.onclick=()=>{if(playing&&playing!==d)stop();v.loop=false;v.muted=false;v.currentTime=0;v.play().catch(()=>{});d.classList.add("live","sound");playing=d};
- v.onended=()=>{d.classList.remove("sound");if(!th.matches(":hover"))stop();else{v.muted=true;v.loop=true;v.play().catch(()=>{})}};
+ th.onclick=()=>{if(playing&&playing!==d)stop();take();v.loop=false;v.muted=false;v.currentTime=0;v.play().catch(()=>{});d.classList.add("live","sound");playing=d};
+ const end=()=>{d.classList.remove("sound");if(!th.matches(":hover"))stop();else{v.muted=true;v.loop=true;v.play().catch(()=>{})}};
  d.querySelector(".cp").onclick=()=>{navigator.clipboard.writeText(r.l).then(()=>toast("Copied: "+r.l),()=>toast(r.l))};
  d.querySelectorAll(".tag").forEach(t=>t.onclick=()=>{on.clear();on.add(t.dataset.t);chips();draw();scrollTo({top:0,behavior:"smooth"})});
  return d;
 }
-const CARDS=new Map(DATA.map(r=>[r.n,card(r)]));
+DATA.forEach(r=>r.h=(r.l+" "+r.n.replace(/-/g," ")+" "+r.m.join(" ")+" "+r.k+" "+r.x.join(" ")).toLowerCase().replace(/[^a-z0-9 ]/g,""));
+const CARDS=new Map(), get=r=>CARDS.get(r.n)||(CARDS.set(r.n,card(r)),CARDS.get(r.n));
+const PAGE=48; let ROWS=[], shown=0;
+function more(){const g=$("grid"), f=document.createDocumentFragment();ROWS.slice(shown,shown+PAGE).forEach(r=>f.appendChild(get(r)));shown+=PAGE;g.appendChild(f)}
 function draw(){
  stop();
- const q=$("q").value.trim(), s=$("sort").value;
+ const q=$("q").value.toLowerCase().replace(/[^a-z0-9 ]/g,"").split(/\s+/).filter(Boolean), s=$("sort").value;
  let rows=DATA.filter(r=>match(r,q));
  rows.sort(s=="az"?(a,b)=>a.l.localeCompare(b.l):s=="short"?(a,b)=>a.s-b.s:s=="long"?(a,b)=>b.s-a.s:(a,b)=>b.o-a.o);
- const g=$("grid");g.replaceChildren(...rows.map(r=>CARDS.get(r.n)));
+ ROWS=rows;shown=0;$("grid").replaceChildren();more();
  $("count").textContent=`Reactions (${rows.length}${rows.length<DATA.length?" of "+DATA.length:""})`;
  $("empty").style.display=rows.length?"none":"block";
 }
-$("q").oninput=draw;$("sort").onchange=draw;
+let T;$("q").oninput=()=>{clearTimeout(T);T=setTimeout(draw,90)};
+const sent=document.createElement("div");sent.style.height="1px";$("grid").after(sent);
+new IntersectionObserver(e=>{if(e[0].isIntersecting&&shown<ROWS.length)more()},{rootMargin:"1200px"}).observe(sent);$("sort").onchange=draw;
 document.addEventListener("keydown",e=>{if(e.key=="/"&&document.activeElement!==$("q")){e.preventDefault();$("q").focus()}if(e.key=="Escape"){$("q").value="";on.clear();chips();draw()}});
 chips();draw();
 </script></body></html>
