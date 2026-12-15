@@ -71,7 +71,7 @@ def build():
         mood, extra = tags_for(r)
         words = " ".join(MOODS.get(m, ("", ""))[1] for m in mood)
         rows.append(dict(n=r["name"], l=r["line"], s=round(r["seconds"], 1), m=mood, x=extra, k=words, o=i,
-                         src=f"https://x.com/asukagrypr/status/{r['source']}"))
+                         src=f"https://x.com/asukagrypr/status/{r['source']}" if str(r['source']).isdigit() else ""))
     moods = [(k, v[0], sum(k in r["m"] for r in rows)) for k, v in MOODS.items()]
     moods = [m for m in moods if m[2]]
     extras = [(k, lab, sum(k in r["x"] for r in rows)) for k, lab in
@@ -174,7 +174,7 @@ function card(r){
  d.innerHTML=`<div class="thumb"><img loading="lazy" decoding="async" width="320" height="180" src="t/${r.n}.webp" alt="">
   <div class="play">${ICON.play}</div><div class="len">${r.s.toFixed(1)} s</div></div>
   <div class="body"><p class="quote">&ldquo;${r.l}&rdquo;</p><div class="tags">${[...r.m,...r.x].map(t=>`<span class="tag" data-t="${t}">${LABEL[t]||t}</span>`).join("")}</div></div>
-  <div class="acts"><a href="clips/${r.n}.mp4" download="${r.n}.mp4">${ICON.dl}Download</a><button class="cp">${ICON.cp}Copy</button><a href="${r.src}" target="_blank" rel="noopener" title="The post it came from">${ICON.src}</a></div>`;
+  <div class="acts"><a href="clips/${r.n}.mp4" download="${r.n}.mp4">${ICON.dl}Download</a><button class="cp">${ICON.cp}Copy</button>${r.src?`<a href="${r.src}" target="_blank" rel="noopener" title="The post it came from">${ICON.src}</a>`:""}</div>`;
  const th=d.querySelector(".thumb"), v=VID;
  const take=()=>{if(v.parentNode!==th){v.removeAttribute("src");v.src="clips/"+r.n+".mp4";th.insertBefore(v,th.children[1]);v.onended=end}};
  th.onmouseenter=()=>{if(playing&&playing!==d)stop();if(!d.classList.contains("sound")){take();v.muted=true;v.loop=true;v.play().catch(()=>{});d.classList.add("live");playing=d}};
