@@ -2,7 +2,7 @@
 
 Short Nick Fuentes reaction clips ready to post as replies: "shut the fuck up", "who cares", "you fucking idiot", "are you insane" and more.
 
-- **Browse them all in [`index.html`](index.html):** download the pack (Code > Download ZIP, or `git clone`), unzip, and double-click `index.html`. Search what he says or a mood ("idiot", "who cares", "wtf"), filter by tag, hover to preview, click to play with sound, and download or copy the line.
+- **Browse them all at https://afclip.github.io/njf-reactions/** Search what he says or a mood ("idiot", "who cares", "wtf"), filter by tag, hover to preview, click to play with sound, and download or copy the line.
 - **Every clip is in [`clips/`](clips/).** Click one, then use the download button.
 - **[`index.md`](index.md)** lists them all with the exact words, the length, a mood tag and the source post.
 - **[`sheet.jpg`](sheet.jpg)** is a contact sheet of the whole pack.
