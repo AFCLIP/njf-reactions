@@ -49,11 +49,11 @@ def tags_for(r):
     line = r["line"].lower()
     t = list(r["tags"]) or (["funny"] if "funny" in line or "hilarious" in line else [])
     extra = []
-    if re.search(r"fuck|retard|pussy", line):
+    if re.search(r"fuck|retard|pussy|shit|bitch|penis|dick|cunt|whore", line):
         extra.append("explicit")
     else:
         extra.append("clean")
-    if line.rstrip().endswith("?"):
+    if line.rstrip().endswith("?") and "question" not in t:
         extra.append("question")
     if r["seconds"] <= 1.5:
         extra.append("quick")
@@ -126,7 +126,7 @@ h1{font-size:20px;margin:0 0 4px}.sub{color:var(--dim);font-size:13px;margin:0 0
 .empty{color:var(--dim);padding:40px 0;text-align:center;display:none}
 .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);opacity:0;background:#fff;color:#000;padding:9px 16px;border-radius:10px;font-weight:600;font-size:14px;transition:.2s;pointer-events:none}
 .toast.on{opacity:1;transform:translateX(-50%)}
-@media(max-width:640px){.bar{flex-wrap:wrap}.logo{width:100%}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}}
+@media(max-width:640px){header{position:static}.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chips>*{flex:none}.bar{flex-wrap:wrap}.logo{width:100%}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}}
 </style></head><body>
 <header>
  <div class="bar">
@@ -176,12 +176,14 @@ function card(r){
   <div class="body"><p class="quote">&ldquo;${r.l}&rdquo;</p><div class="tags">${[...r.m,...r.x].map(t=>`<span class="tag" data-t="${t}">${LABEL[t]||t}</span>`).join("")}</div></div>
   <div class="acts"><a href="clips/${r.n}.mp4" download="${r.n}.mp4">${ICON.dl}Download</a><button class="cp">${ICON.cp}Copy</button>${r.src?`<a href="${r.src}" target="_blank" rel="noopener" title="The post it came from">${ICON.src}</a>`:""}</div>`;
  const th=d.querySelector(".thumb"), v=VID;
+ const tk=k=>{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:k+"/"+r.n,title:r.l,event:true})};
+ d.querySelector(".acts a[download]").addEventListener("click",()=>tk("download"));
  const take=()=>{if(v.parentNode!==th){v.removeAttribute("src");v.src="clips/"+r.n+".mp4";th.insertBefore(v,th.children[1]);v.onended=end}};
  th.onmouseenter=()=>{if(playing&&playing!==d)stop();if(!d.classList.contains("sound")){take();v.muted=true;v.loop=true;v.play().catch(()=>{});d.classList.add("live");playing=d}};
  th.onmouseleave=()=>{if(!d.classList.contains("sound"))stop()};
- th.onclick=()=>{if(playing&&playing!==d)stop();take();v.loop=false;v.muted=false;v.currentTime=0;v.play().catch(()=>{});d.classList.add("live","sound");playing=d};
+ th.onclick=()=>{tk("play");if(playing&&playing!==d)stop();take();v.loop=false;v.muted=false;v.currentTime=0;v.play().catch(()=>{});d.classList.add("live","sound");playing=d};
  const end=()=>{d.classList.remove("sound");if(!th.matches(":hover"))stop();else{v.muted=true;v.loop=true;v.play().catch(()=>{})}};
- d.querySelector(".cp").onclick=()=>{navigator.clipboard.writeText(r.l).then(()=>toast("Copied: "+r.l),()=>toast(r.l))};
+ d.querySelector(".cp").onclick=()=>{tk("copy");navigator.clipboard.writeText(r.l).then(()=>toast("Copied: "+r.l),()=>toast(r.l))};
  d.querySelectorAll(".tag").forEach(t=>t.onclick=()=>{on.clear();on.add(t.dataset.t);chips();draw();scrollTo({top:0,behavior:"smooth"})});
  return d;
 }
@@ -203,7 +205,9 @@ const sent=document.createElement("div");sent.style.height="1px";$("grid").after
 new IntersectionObserver(e=>{if(e[0].isIntersecting&&shown<ROWS.length)more()},{rootMargin:"1200px"}).observe(sent);$("sort").onchange=draw;
 document.addEventListener("keydown",e=>{if(e.key=="/"&&document.activeElement!==$("q")){e.preventDefault();$("q").focus()}if(e.key=="Escape"){$("q").value="";on.clear();chips();draw()}});
 chips();draw();
-</script></body></html>
+</script>
+<script data-goatcounter="https://njfreactions.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
 """
 
 if __name__ == "__main__":
