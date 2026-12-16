@@ -7992,5 +7992,817 @@
   "file": "njfreact\\clips\\no-balls-no-penis.mp4",
   "caption": false,
   "vertical": false
+ },
+ {
+  "name": "absolutely-dead-serious",
+  "line": "Absolutely dead serious.",
+  "tags": [
+   "agree"
+  ],
+  "source": "2131249455458652340",
+  "start": 14.26,
+  "end": 16.58,
+  "seconds": 2.32,
+  "file": "njfreact\\clips\\absolutely-dead-serious.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "are-you-kidding-me",
+  "line": "Are you kidding me?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2132724213962482019",
+  "start": 127.26,
+  "end": 128.94,
+  "seconds": 1.68,
+  "file": "njfreact\\clips\\are-you-kidding-me.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "does-he-really-believe-this",
+  "line": "Does he really believe this?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2131249455458652340",
+  "start": 235.88,
+  "end": 237.36,
+  "seconds": 1.48,
+  "file": "njfreact\\clips\\does-he-really-believe-this.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "fuck-these-people",
+  "line": "Fuck these people.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132952009787814096",
+  "start": 18.82,
+  "end": 20.32,
+  "seconds": 1.5,
+  "file": "njfreact\\clips\\fuck-these-people.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "good-luck-with-that",
+  "line": "Good luck with that.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2132724213962482019",
+  "start": 93.8,
+  "end": 95.28,
+  "seconds": 1.48,
+  "file": "njfreact\\clips\\good-luck-with-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "how-s-that-going-for-you",
+  "line": "How's that going for you?",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2132724213962482019",
+  "start": 72.34,
+  "end": 74.26,
+  "seconds": 1.92,
+  "file": "njfreact\\clips\\how-s-that-going-for-you.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-can-t-get-enough-of-that",
+  "line": "I can't get enough of that.",
+  "tags": [
+   "funny"
+  ],
+  "source": "2131249455458652340",
+  "start": 4.48,
+  "end": 6.18,
+  "seconds": 1.7,
+  "file": "njfreact\\clips\\i-can-t-get-enough-of-that.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-cannot-wait-for-that-sound-bite",
+  "line": "I cannot wait for that sound bite.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2132853678549643350",
+  "start": 78.34,
+  "end": 81.8,
+  "seconds": 3.46,
+  "file": "njfreact\\clips\\i-cannot-wait-for-that-sound-bite.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-know-it-s-a-joke-but-it-s-true",
+  "line": "I know it's a joke, but it's true.",
+  "tags": [
+   "agree"
+  ],
+  "source": "2132715996121346288",
+  "start": 258.5,
+  "end": 260.44,
+  "seconds": 1.94,
+  "file": "njfreact\\clips\\i-know-it-s-a-joke-but-it-s-true.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-will-never-vote-for-that-guy",
+  "line": "I will never vote for that guy.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132699848692638065",
+  "start": 97.06,
+  "end": 99.2,
+  "seconds": 2.14,
+  "file": "njfreact\\clips\\i-will-never-vote-for-that-guy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "is-this-guy-just-crazy",
+  "line": "Is this guy just crazy?",
+  "tags": [
+   "insult"
+  ],
+  "source": "2131249455458652340",
+  "start": 234.52,
+  "end": 235.94,
+  "seconds": 1.42,
+  "file": "njfreact\\clips\\is-this-guy-just-crazy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-a-joke",
+  "line": "It's a joke.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132955702142357670",
+  "start": 22.52,
+  "end": 23.6,
+  "seconds": 1.08,
+  "file": "njfreact\\clips\\it-s-a-joke.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-not-a-good-sign",
+  "line": "It's not a good sign.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2131433843932659904",
+  "start": 270.22,
+  "end": 272.02,
+  "seconds": 1.8,
+  "file": "njfreact\\clips\\it-s-not-a-good-sign.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "no-we-re-groypers-and-fuck-everybody-else",
+  "line": "No, we're groypers and fuck everybody else.",
+  "tags": [
+   "hype"
+  ],
+  "source": "2132730726777024815",
+  "start": 118.64,
+  "end": 122.12,
+  "seconds": 3.48,
+  "file": "njfreact\\clips\\no-we-re-groypers-and-fuck-everybody-else.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "none-of-that-is-true",
+  "line": "None of that is true.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2131268935400259669",
+  "start": 68.38,
+  "end": 70.58,
+  "seconds": 2.2,
+  "file": "njfreact\\clips\\none-of-that-is-true.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "nothing-to-see-there-i-m-sure",
+  "line": "Nothing to see there, I'm sure.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2132249217368248527",
+  "start": 46.16,
+  "end": 48.56,
+  "seconds": 2.4,
+  "file": "njfreact\\clips\\nothing-to-see-there-i-m-sure.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "now-that-s-based",
+  "line": "Now that's based.",
+  "tags": [
+   "agree"
+  ],
+  "source": "2131419784059269372",
+  "start": 33.24,
+  "end": 35.26,
+  "seconds": 2.02,
+  "file": "njfreact\\clips\\now-that-s-based.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "remember-this-kind-of-nonsense-okay",
+  "line": "Remember this kind of nonsense, okay?",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2132706498375761963",
+  "start": 55.3,
+  "end": 58.68,
+  "seconds": 3.38,
+  "file": "njfreact\\clips\\remember-this-kind-of-nonsense-okay.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "so-that-s-really-disappointing-but-not-surprisin",
+  "line": "So that's really disappointing, but not surprising.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132706498375761963",
+  "start": 117.96,
+  "end": 121.36,
+  "seconds": 3.4,
+  "file": "njfreact\\clips\\so-that-s-really-disappointing-but-not-surprisin.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "that-s-too-crazy",
+  "line": "That's too crazy.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2131249531551695114",
+  "start": 70.7,
+  "end": 72.22,
+  "seconds": 1.52,
+  "file": "njfreact\\clips\\that-s-too-crazy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "the-switchup-is-crazy",
+  "line": "The switchup is crazy.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2132883386037416094",
+  "start": 1.46,
+  "end": 2.56,
+  "seconds": 1.1,
+  "file": "njfreact\\clips\\the-switchup-is-crazy.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-re-dumb",
+  "line": "They're dumb",
+  "tags": [
+   "insult"
+  ],
+  "source": "2132857200075067606",
+  "start": 182.54,
+  "end": 183.6,
+  "seconds": 1.06,
+  "file": "njfreact\\clips\\they-re-dumb.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-re-not-funny",
+  "line": "They're not funny.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132712715802263568",
+  "start": 307.06,
+  "end": 308.86,
+  "seconds": 1.8,
+  "file": "njfreact\\clips\\they-re-not-funny.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "we-love-it-dude",
+  "line": "We love it, dude.",
+  "tags": [
+   "thanks"
+  ],
+  "source": "2132889123644162276",
+  "start": 48.54,
+  "end": 49.62,
+  "seconds": 1.08,
+  "file": "njfreact\\clips\\we-love-it-dude.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what",
+  "line": "What?",
+  "tags": [
+   "question"
+  ],
+  "source": "2131249455458652340",
+  "start": 200.8,
+  "end": 201.8,
+  "seconds": 1.0,
+  "file": "njfreact\\clips\\what.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "yeah-but-i-m-the-bad-guy-right",
+  "line": "Yeah, but I'm the bad guy, right?",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2131841520919515617",
+  "start": 70.8,
+  "end": 72.74,
+  "seconds": 1.94,
+  "file": "njfreact\\clips\\yeah-but-i-m-the-bad-guy-right.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "yeah-how-s-that-working-out",
+  "line": "Yeah, how's that working out?",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2132724213962482019",
+  "start": 84.0,
+  "end": 85.94,
+  "seconds": 1.94,
+  "file": "njfreact\\clips\\yeah-how-s-that-working-out.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "yeah-i-m-sure-that-ll-get-him-to-stop",
+  "line": "Yeah, I'm sure that'll get him to stop.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2132724213962482019",
+  "start": 91.2,
+  "end": 93.22,
+  "seconds": 2.02,
+  "file": "njfreact\\clips\\yeah-i-m-sure-that-ll-get-him-to-stop.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "he-s-vanquished",
+  "line": "He's vanquished.",
+  "tags": [
+   "funny"
+  ],
+  "source": "2131259536527024320",
+  "start": 180.96,
+  "end": 182.5,
+  "seconds": 1.54,
+  "file": "njfreact\\clips\\he-s-vanquished.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "hmm",
+  "line": "Hmm.",
+  "tags": [
+   "question"
+  ],
+  "source": "2132249217368248527",
+  "start": 39.06,
+  "end": 40.06,
+  "seconds": 1.0,
+  "file": "njfreact\\clips\\hmm.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-don-t-think-that-s-happening",
+  "line": "I don't think that's happening.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2131509331921105230",
+  "start": 56.02,
+  "end": 58.46,
+  "seconds": 2.44,
+  "file": "njfreact\\clips\\i-don-t-think-that-s-happening.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-want-to-retire",
+  "line": "I want to retire.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2131757555042955613",
+  "start": 55.06,
+  "end": 57.1,
+  "seconds": 2.04,
+  "file": "njfreact\\clips\\i-want-to-retire.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-m-26-and-losing-my-fire",
+  "line": "I'm 26 and losing my fire.",
+  "tags": [
+   "funny"
+  ],
+  "source": "2132928691596333480",
+  "start": 0.06,
+  "end": 1.46,
+  "seconds": 1.4,
+  "file": "njfreact\\clips\\i-m-26-and-losing-my-fire.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-m-not-against-you",
+  "line": "I'm not against you.",
+  "tags": [
+   "agree"
+  ],
+  "source": "2132730726777024815",
+  "start": 34.5,
+  "end": 35.9,
+  "seconds": 1.4,
+  "file": "njfreact\\clips\\i-m-not-against-you.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "if-you-don-t-work-hard-you-will-die",
+  "line": "If you don't work hard, you will die.",
+  "tags": [
+   "hype"
+  ],
+  "source": "2132928691596333480",
+  "start": 58.18,
+  "end": 61.24,
+  "seconds": 3.06,
+  "file": "njfreact\\clips\\if-you-don-t-work-hard-you-will-die.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "if-you-re-a-groyper-you-re-with-me",
+  "line": "If you're a groyper, you're with me.",
+  "tags": [
+   "hype"
+  ],
+  "source": "2132730726777024815",
+  "start": 122.16,
+  "end": 124.06,
+  "seconds": 1.9,
+  "file": "njfreact\\clips\\if-you-re-a-groyper-you-re-with-me.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "is-it-the-aliens",
+  "line": "Is it the aliens?",
+  "tags": [
+   "funny"
+  ],
+  "source": "2131249455458652340",
+  "start": 141.44,
+  "end": 142.7,
+  "seconds": 1.26,
+  "file": "njfreact\\clips\\is-it-the-aliens.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-doesn-t-matter",
+  "line": "It doesn't matter.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132706498375761963",
+  "start": 154.44,
+  "end": 155.38,
+  "seconds": 0.94,
+  "file": "njfreact\\clips\\it-doesn-t-matter.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-just-doesn-t-make-sense-to-me",
+  "line": "It just doesn't make sense to me.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2131249455458652340",
+  "start": 256.6,
+  "end": 258.94,
+  "seconds": 2.34,
+  "file": "njfreact\\clips\\it-just-doesn-t-make-sense-to-me.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-not-working",
+  "line": "It's not working.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2132724213962482019",
+  "start": 74.2,
+  "end": 75.86,
+  "seconds": 1.66,
+  "file": "njfreact\\clips\\it-s-not-working.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-poison",
+  "line": "It's poison.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2132928691596333480",
+  "start": 247.88,
+  "end": 248.9,
+  "seconds": 1.02,
+  "file": "njfreact\\clips\\it-s-poison.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "it-s-war",
+  "line": "It's war.",
+  "tags": [
+   "hype"
+  ],
+  "source": "2132730726777024815",
+  "start": 136.26,
+  "end": 137.52,
+  "seconds": 1.26,
+  "file": "njfreact\\clips\\it-s-war.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "like-where-are-you-brother",
+  "line": "Like where are you brother?",
+  "tags": [
+   "question"
+  ],
+  "source": "2132883386037416094",
+  "start": 137.72,
+  "end": 139.28,
+  "seconds": 1.56,
+  "file": "njfreact\\clips\\like-where-are-you-brother.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "maybe-it-s-a-demonic-attack",
+  "line": "Maybe it's a demonic attack.",
+  "tags": [
+   "funny"
+  ],
+  "source": "2131509331921105230",
+  "start": 48.94,
+  "end": 50.96,
+  "seconds": 2.02,
+  "file": "njfreact\\clips\\maybe-it-s-a-demonic-attack.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "maybe-she-had-a-stroke",
+  "line": "Maybe she had a stroke.",
+  "tags": [
+   "funny"
+  ],
+  "source": "2131249455458652340",
+  "start": 259.12,
+  "end": 261.24,
+  "seconds": 2.12,
+  "file": "njfreact\\clips\\maybe-she-had-a-stroke.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "no-we-have-to-vote-for-trump-now",
+  "line": "No, we have to vote for Trump now.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2132724213962482019",
+  "start": 65.94,
+  "end": 68.16,
+  "seconds": 2.22,
+  "file": "njfreact\\clips\\no-we-have-to-vote-for-trump-now.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "oh-poor-edward",
+  "line": "Oh, poor Edward.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2131524439313699086",
+  "start": 10.44,
+  "end": 11.88,
+  "seconds": 1.44,
+  "file": "njfreact\\clips\\oh-poor-edward.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "repeat-after-me",
+  "line": "Repeat after me.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2131886829368389705",
+  "start": 89.76,
+  "end": 90.84,
+  "seconds": 1.08,
+  "file": "njfreact\\clips\\repeat-after-me.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "these-people-are-not-our-allies",
+  "line": "These people are not our allies.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132724213962482019",
+  "start": 23.28,
+  "end": 25.8,
+  "seconds": 2.52,
+  "file": "njfreact\\clips\\these-people-are-not-our-allies.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-didn-t-learn-their-lesson",
+  "line": "They didn't learn their lesson.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2132724213962482019",
+  "start": 95.8,
+  "end": 97.3,
+  "seconds": 1.5,
+  "file": "njfreact\\clips\\they-didn-t-learn-their-lesson.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "they-do-not-like-us",
+  "line": "They do not like us.",
+  "tags": [
+   "told-you"
+  ],
+  "source": "2132730726777024815",
+  "start": 62.56,
+  "end": 65.08,
+  "seconds": 2.52,
+  "file": "njfreact\\clips\\they-do-not-like-us.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "uh-oh-whoops",
+  "line": "Uh-oh, whoops.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2132855037307338967",
+  "start": 55.6,
+  "end": 56.48,
+  "seconds": 0.88,
+  "file": "njfreact\\clips\\uh-oh-whoops.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "very-suspicious",
+  "line": "Very suspicious.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2132249217368248527",
+  "start": 56.42,
+  "end": 58.02,
+  "seconds": 1.6,
+  "file": "njfreact\\clips\\very-suspicious.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "we-are-not",
+  "line": "We are not.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132715996121346288",
+  "start": 119.72,
+  "end": 120.94,
+  "seconds": 1.22,
+  "file": "njfreact\\clips\\we-are-not.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "we-ll-come-in-through-the-back-door",
+  "line": "We'll come in through the back door.",
+  "tags": [
+   "funny"
+  ],
+  "source": "2132706498375761963",
+  "start": 163.8,
+  "end": 165.76,
+  "seconds": 1.96,
+  "file": "njfreact\\clips\\we-ll-come-in-through-the-back-door.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "well-let-s-see",
+  "line": "Well, let's see.",
+  "tags": [
+   "question"
+  ],
+  "source": "2131841520919515617",
+  "start": 80.58,
+  "end": 81.56,
+  "seconds": 0.98,
+  "file": "njfreact\\clips\\well-let-s-see.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "you-re-in-bed-with-five-dogs",
+  "line": "You're in bed with five dogs.",
+  "tags": [
+   "funny"
+  ],
+  "source": "2131249455458652340",
+  "start": 306.34,
+  "end": 308.6,
+  "seconds": 2.26,
+  "file": "njfreact\\clips\\you-re-in-bed-with-five-dogs.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "can-you-say-that-in-farsi-please",
+  "line": "Can you say that in Farsi, please?",
+  "tags": [
+   "funny"
+  ],
+  "source": "2131886829368389705",
+  "start": 98.96,
+  "end": 101.38,
+  "seconds": 2.42,
+  "file": "njfreact\\clips\\can-you-say-that-in-farsi-please.mp4",
+  "caption": false,
+  "vertical": false
  }
 ]

@@ -360,6 +360,18 @@ def cmd_drop(a):
     save_pack(pack); write_index(pack)
 
 
+def post_url(src):
+    """The X link of a library post, under the account that posted it (asukagrypr if the post is not filed)."""
+    src = str(src)
+    if not src.isdigit():
+        return ""
+    who = "asukagrypr"
+    info = ROOT / "njfedit" / "library" / src / "clip.info.json"
+    if info.exists():
+        who = json.loads(info.read_text(encoding="utf-8")).get("uploader_id") or who
+    return f"https://x.com/{who}/status/{src}"
+
+
 def write_index(pack):
     lines = ["# NJF reactions", "",
              "Ready-to-post Nick reaction clips (no logo card). "
@@ -368,7 +380,7 @@ def write_index(pack):
     for r in sorted(pack, key=lambda r: (r["tags"][:1], r["name"])):
         f = r["file"].replace("njfreact/", "").replace("njfreact\\", "").replace("\\", "/")
         src = r["source"]
-        link = f"[{src}](https://x.com/asukagrypr/status/{src})" if src.isdigit() else src
+        link = f"[{src}]({post_url(src)})" if src.isdigit() else src
         lines.append(f"| [{r['name']}]({f.replace(' ', '%20')}) | {r['line']} | {r['seconds']:.1f}s | "
                      f"{', '.join(r['tags'])} | {link} {fmt(r['start'])} |")
     (HERE / "index.md").write_text("\n".join(lines) + "\n", encoding="utf-8")

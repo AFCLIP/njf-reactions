@@ -10,6 +10,10 @@ import json
 import os
 import re
 import subprocess
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import react as R  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -71,7 +75,7 @@ def build():
         mood, extra = tags_for(r)
         words = " ".join(MOODS.get(m, ("", ""))[1] for m in mood)
         rows.append(dict(n=r["name"], l=r["line"], s=round(r["seconds"], 1), m=mood, x=extra, k=words, o=i,
-                         src=f"https://x.com/asukagrypr/status/{r['source']}" if str(r['source']).isdigit() else ""))
+                         src=R.post_url(r['source'])))
     moods = [(k, v[0], sum(k in r["m"] for r in rows)) for k, v in MOODS.items()]
     moods = [m for m in moods if m[2]]
     extras = [(k, lab, sum(k in r["x"] for r in rows)) for k, lab in
