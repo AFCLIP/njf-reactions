@@ -9060,5 +9060,258 @@
   "file": "njfreact\\clips\\glad-youre-back-in-the-church.mp4",
   "caption": false,
   "vertical": false
+ },
+ {
+  "name": "thats-what-an-idiot-would-do",
+  "line": "That is what an idiot would do.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2133059514865951125",
+  "start": 141.35,
+  "end": 144.46,
+  "seconds": 3.11,
+  "file": "njfreact\\clips\\thats-what-an-idiot-would-do.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "most-disgusting-thing-ive-ever-seen",
+  "line": "It is just one of the most disgusting things I've ever seen.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2133058038604952015",
+  "start": 0.0,
+  "end": 3.44,
+  "seconds": 3.44,
+  "file": "njfreact\\clips\\most-disgusting-thing-ive-ever-seen.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "are-you-kidding-me-2",
+  "line": "Are you kidding me?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2132724099025969305",
+  "start": 134.97,
+  "end": 136.7,
+  "seconds": 1.73,
+  "file": "njfreact\\clips\\are-you-kidding-me-2.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "like-are-you-kidding",
+  "line": "Like, are you kidding?",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2132718075472384015",
+  "start": 101.83,
+  "end": 103.45,
+  "seconds": 1.62,
+  "file": "njfreact\\clips\\like-are-you-kidding.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "its-a-joke",
+  "line": "It's a joke.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2132701746933948882",
+  "start": 2.67,
+  "end": 3.84,
+  "seconds": 1.17,
+  "file": "njfreact\\clips\\its-a-joke.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "wrong-about-everything-stop-listening",
+  "line": "At a certain point, if you're just wrong about everything, maybe people need to stop listening.",
+  "tags": [
+   "told-you",
+   "insult"
+  ],
+  "source": "2133064437859016736",
+  "start": 8.37,
+  "end": 13.33,
+  "seconds": 4.96,
+  "file": "njfreact\\clips\\wrong-about-everything-stop-listening.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "everything-wrong-with-the-country",
+  "line": "This is everything that's wrong with the country.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2133075351987245559",
+  "start": 54.79,
+  "end": 57.3,
+  "seconds": 2.51,
+  "file": "njfreact\\clips\\everything-wrong-with-the-country.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-pray-to-god-no-further-violence",
+  "line": "I pray to God there is no further violence.",
+  "tags": [
+   "faith"
+  ],
+  "source": "2131502732028543033",
+  "start": 10.27,
+  "end": 13.45,
+  "seconds": 3.18,
+  "file": "njfreact\\clips\\i-pray-to-god-no-further-violence.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "what-makes-us-good-is-christ",
+  "line": "And what makes us good is that we have Christ.",
+  "tags": [
+   "faith"
+  ],
+  "source": "2131502732028543033",
+  "start": 61.89,
+  "end": 64.89,
+  "seconds": 3.0,
+  "file": "njfreact\\clips\\what-makes-us-good-is-christ.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "god-can-save-the-world",
+  "line": "God can save us. God can save the world.",
+  "tags": [
+   "faith"
+  ],
+  "source": "2131502732028543033",
+  "start": 133.61,
+  "end": 138.19,
+  "seconds": 4.58,
+  "file": "njfreact\\clips\\god-can-save-the-world.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "yeah-thats-disgusting",
+  "line": "Yeah, that's disgusting.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2133080845468733559",
+  "start": 6.13,
+  "end": 7.76,
+  "seconds": 1.63,
+  "file": "njfreact\\clips\\yeah-thats-disgusting.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "i-dont-care-what-anybody-says",
+  "line": "I don't care what anybody says.",
+  "tags": [
+   "dismiss"
+  ],
+  "source": "2133080014229000413",
+  "start": 125.81,
+  "end": 127.28,
+  "seconds": 1.47,
+  "file": "njfreact\\clips\\i-dont-care-what-anybody-says.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "dont-play-dumb",
+  "line": "Don't play dumb.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2133060692173590833",
+  "start": 82.33,
+  "end": 83.66,
+  "seconds": 1.33,
+  "file": "njfreact\\clips\\dont-play-dumb.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "theyre-playing-dumb",
+  "line": "They're playing dumb.",
+  "tags": [
+   "annoyed"
+  ],
+  "source": "2133061473849254286",
+  "start": 188.23,
+  "end": 189.54,
+  "seconds": 1.31,
+  "file": "njfreact\\clips\\theyre-playing-dumb.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "just-hilarious-stuff",
+  "line": "Just hilarious stuff.",
+  "tags": [
+   "sarcasm"
+  ],
+  "source": "2133058484040265826",
+  "start": 179.91,
+  "end": 181.96,
+  "seconds": 2.05,
+  "file": "njfreact\\clips\\just-hilarious-stuff.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "most-disgusting-human-being",
+  "line": "It's one of the most disgusting human beings I've ever seen in my life.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2133057586526376359",
+  "start": 94.72,
+  "end": 98.74,
+  "seconds": 4.02,
+  "file": "njfreact\\clips\\most-disgusting-human-being.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "its-totally-insane",
+  "line": "It's totally insane.",
+  "tags": [
+   "disbelief"
+  ],
+  "source": "2133057586526376359",
+  "start": 207.57,
+  "end": 209.59,
+  "seconds": 2.02,
+  "file": "njfreact\\clips\\its-totally-insane.mp4",
+  "caption": false,
+  "vertical": false
+ },
+ {
+  "name": "you-stupid-bastard",
+  "line": "You stupid bastard.",
+  "tags": [
+   "insult"
+  ],
+  "source": "2132973993187553448",
+  "start": 48.79,
+  "end": 50.41,
+  "seconds": 1.62,
+  "file": "njfreact\\clips\\you-stupid-bastard.mp4",
+  "caption": false,
+  "vertical": false
  }
 ]

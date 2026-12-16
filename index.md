@@ -55,8 +55,10 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [can-we-just-stop](clips/can-we-just-stop.mp4) | Can we just stop? | 1.9s | annoyed | [2127633027606151168](https://x.com/asukagrypr/status/2127633027606151168) 3:52.81 |
 | [don-t-even-play-with-me](clips/don-t-even-play-with-me.mp4) | Don't even play with me. | 1.8s | annoyed | [2129346765648511220](https://x.com/asukagrypr/status/2129346765648511220) 3:10.62 |
 | [don-t-say-that](clips/don-t-say-that.mp4) | Don't say that. | 0.9s | annoyed | [2132732774457192720](https://x.com/asukagrypr/status/2132732774457192720) 0:59.04 |
+| [dont-play-dumb](clips/dont-play-dumb.mp4) | Don't play dumb. | 1.3s | annoyed | [2133060692173590833](https://x.com/asukagrypr/status/2133060692173590833) 1:22.33 |
 | [enough-already](clips/enough-already.mp4) | Enough already. | 1.1s | annoyed | [2128344968918114810](https://x.com/asukagrypr/status/2128344968918114810) 2:30.75 |
 | [enough-with-the-larp](clips/enough-with-the-larp.mp4) | Enough with the LARP. | 1.4s | annoyed | [2128344968918114810](https://x.com/asukagrypr/status/2128344968918114810) 2:31.74 |
+| [everything-wrong-with-the-country](clips/everything-wrong-with-the-country.mp4) | This is everything that's wrong with the country. | 2.5s | annoyed | [2133075351987245559](https://x.com/TheGroyperr/status/2133075351987245559) 0:54.79 |
 | [he-is-impossible](clips/he-is-impossible.mp4) | He is impossible. | 1.5s | annoyed | [2125115664163803268](https://x.com/asukagrypr/status/2125115664163803268) 3:00.90 |
 | [i-don-t-like-this](clips/i-don-t-like-this.mp4) | I don't like this. | 1.1s | annoyed | [2125114897256378495](https://x.com/asukagrypr/status/2125114897256378495) 6:37.54 |
 | [i-hate-him](clips/i-hate-him.mp4) | I hate him. | 1.1s | annoyed | [2130900651517624417](https://x.com/asukagrypr/status/2130900651517624417) 12:12.50 |
@@ -88,6 +90,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [that-s-about-as-bad-as-it-gets](clips/that-s-about-as-bad-as-it-gets.mp4) | That's about as bad as it gets. | 2.1s | annoyed | [2128349937394205149](https://x.com/asukagrypr/status/2128349937394205149) 2:00.72 |
 | [that-s-not-right](clips/that-s-not-right.mp4) | That's not right. | 1.0s | annoyed | [2127609838423478339](https://x.com/asukagrypr/status/2127609838423478339) 1:27.20 |
 | [there-s-no-good-excuse-for-it](clips/there-s-no-good-excuse-for-it.mp4) | There's no good excuse for it. | 1.9s | annoyed | [2125094037212540952](https://x.com/asukagrypr/status/2125094037212540952) 3:04.64 |
+| [theyre-playing-dumb](clips/theyre-playing-dumb.mp4) | They're playing dumb. | 1.3s | annoyed | [2133061473849254286](https://x.com/asukagrypr/status/2133061473849254286) 3:08.23 |
 | [this-is-actually-not-good-enough](clips/this-is-actually-not-good-enough.mp4) | This is actually not good enough. | 2.2s | annoyed | [2130529377247195292](https://x.com/asukagrypr/status/2130529377247195292) 4:36.04 |
 | [this-is-indicative-of-a-very-bad-mindset](clips/this-is-indicative-of-a-very-bad-mindset.mp4) | This is indicative of a very bad mindset. | 3.9s | annoyed | [2132724005266502093](https://x.com/asukagrypr/status/2132724005266502093) 0:23.54 |
 | [this-is-something-that-just-shouldn-t-be-happeni](clips/this-is-something-that-just-shouldn-t-be-happeni.mp4) | This is something that just shouldn't be happening. | 2.5s | annoyed | [2127609556750705042](https://x.com/asukagrypr/status/2127609556750705042) 0:45.16 |
@@ -98,6 +101,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [and-you-go-really](clips/and-you-go-really.mp4) | And you go, really? | 1.1s | disbelief | [2125825662212817146](https://x.com/asukagrypr/status/2125825662212817146) 0:20.40 |
 | [are-you-insane](clips/are-you-insane.mp4) | Are you insane? | 1.5s | disbelief | [2127897671851770082](https://x.com/asukagrypr/status/2127897671851770082) 6:32.51 |
 | [are-you-kidding-me](clips/are-you-kidding-me.mp4) | Are you kidding me? | 1.7s | disbelief | [2132724213962482019](https://x.com/FuentesUpdates/status/2132724213962482019) 2:07.26 |
+| [are-you-kidding-me-2](clips/are-you-kidding-me-2.mp4) | Are you kidding me? | 1.7s | disbelief | [2132724099025969305](https://x.com/TheGroyperr/status/2132724099025969305) 2:14.97 |
 | [are-you-seeing-this](clips/are-you-seeing-this.mp4) | Are you seeing this? | 1.7s | disbelief, question | [2130030050921845189](https://x.com/asukagrypr/status/2130030050921845189) 22:40.16 |
 | [can-you-believe-this](clips/can-you-believe-this.mp4) | Can you believe this? | 1.4s | disbelief, question | [2125669888245338466](https://x.com/asukagrypr/status/2125669888245338466) 0:38.02 |
 | [damn](clips/damn.mp4) | Damn. | 1.0s | disbelief | [2126771023949496445](https://x.com/asukagrypr/status/2126771023949496445) 3:13.44 |
@@ -127,9 +131,12 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [it-s-pretty-sick-right](clips/it-s-pretty-sick-right.mp4) | It's pretty sick, right? | 1.4s | disbelief | [2129034514630660118](https://x.com/asukagrypr/status/2129034514630660118) 1:27.64 |
 | [it-s-so-crazy](clips/it-s-so-crazy.mp4) | It's so crazy. | 1.2s | disbelief | [2127897671851770082](https://x.com/asukagrypr/status/2127897671851770082) 0:54.48 |
 | [it-was-crazy](clips/it-was-crazy.mp4) | It was crazy. | 1.1s | disbelief | [2128366895657369659](https://x.com/asukagrypr/status/2128366895657369659) 0:33.84 |
+| [its-totally-insane](clips/its-totally-insane.mp4) | It's totally insane. | 2.0s | disbelief | [2133057586526376359](https://x.com/asukagrypr/status/2133057586526376359) 3:27.57 |
+| [like-are-you-kidding](clips/like-are-you-kidding.mp4) | Like, are you kidding? | 1.6s | disbelief | [2132718075472384015](https://x.com/TheGroyperr/status/2132718075472384015) 1:41.83 |
 | [like-no-way](clips/like-no-way.mp4) | Like no way. | 1.0s | disbelief | [2132732584358768877](https://x.com/asukagrypr/status/2132732584358768877) 1:03.14 |
 | [like-what-the-fuck](clips/like-what-the-fuck.mp4) | Like what the fuck? | 1.7s | disbelief | [2125333820341948892](https://x.com/asukagrypr/status/2125333820341948892) 1:22.72 |
 | [like-what-the-fuck-is-going-on-there](clips/like-what-the-fuck-is-going-on-there.mp4) | Like, what the fuck is going on there? | 1.8s | disbelief | [2125333820341948892](https://x.com/asukagrypr/status/2125333820341948892) 2:37.88 |
+| [most-disgusting-thing-ive-ever-seen](clips/most-disgusting-thing-ive-ever-seen.mp4) | It is just one of the most disgusting things I've ever seen. | 3.4s | disbelief | [2133058038604952015](https://x.com/TheGroyperr/status/2133058038604952015) 0:00.00 |
 | [my-brain-hurts](clips/my-brain-hurts.mp4) | My brain hurts. | 2.0s | disbelief, funny | [2130882870281752658](https://x.com/asukagrypr/status/2130882870281752658) 3:09.46 |
 | [no-no-fucking-way](clips/no-no-fucking-way.mp4) | No, no fucking way. | 1.9s | disbelief | [2127241035684454531](https://x.com/asukagrypr/status/2127241035684454531) 1:34.00 |
 | [no-way](clips/no-way.mp4) | No way. | 1.1s | disbelief | [2127241035684454531](https://x.com/asukagrypr/status/2127241035684454531) 1:35.82 |
@@ -165,6 +172,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [what-year-is-it](clips/what-year-is-it.mp4) | What year is it? | 1.7s | disbelief, question | [2128737708151566746](https://x.com/asukagrypr/status/2128737708151566746) 0:33.44 |
 | [when-have-you-ever-seen-anything-like-that](clips/when-have-you-ever-seen-anything-like-that.mp4) | When have you ever seen anything like that? | 2.5s | disbelief, question | [2125453784164016448](https://x.com/asukagrypr/status/2125453784164016448) 1:44.42 |
 | [yeah-thats-crazy](clips/yeah-thats-crazy.mp4) | Yeah, that's crazy. | 1.3s | disbelief | [2130537026315526643](https://x.com/asukagrypr/status/2130537026315526643) 0:05.89 |
+| [yeah-thats-disgusting](clips/yeah-thats-disgusting.mp4) | Yeah, that's disgusting. | 1.6s | disbelief | [2133080845468733559](https://x.com/asukagrypr/status/2133080845468733559) 0:06.13 |
 | [yikes](clips/yikes.mp4) | Yikes. | 0.9s | disbelief | [2124604138940236124](https://x.com/asukagrypr/status/2124604138940236124) 1:15.16 |
 | [you-can-t-make-this-stuff-up](clips/you-can-t-make-this-stuff-up.mp4) | You can't make this stuff up. | 2.0s | disbelief | [2130882870281752658](https://x.com/asukagrypr/status/2130882870281752658) 3:27.24 |
 | [you-know-it-s-nuts](clips/you-know-it-s-nuts.mp4) | You know, it's nuts. | 3.3s | disbelief | [2125115664163803268](https://x.com/asukagrypr/status/2125115664163803268) 2:01.16 |
@@ -192,6 +200,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [i-don-t-know-what-that-means](clips/i-don-t-know-what-that-means.mp4) | I don't know what that means. | 1.5s | dismiss | [2128357624374858198](https://x.com/asukagrypr/status/2128357624374858198) 0:10.40 |
 | [i-don-t-think-that-s-happening](clips/i-don-t-think-that-s-happening.mp4) | I don't think that's happening. | 2.4s | dismiss | [2131509331921105230](https://x.com/AF_REDSHIFT/status/2131509331921105230) 0:56.02 |
 | [i-dont-care-at-all-about-you](clips/i-dont-care-at-all-about-you.mp4) | No, again, I don't care at all about you. | 1.9s | dismiss | [2124601595468153327](https://x.com/asukagrypr/status/2124601595468153327) 0:19.13 |
+| [i-dont-care-what-anybody-says](clips/i-dont-care-what-anybody-says.mp4) | I don't care what anybody says. | 1.5s | dismiss | [2133080014229000413](https://x.com/asukagrypr/status/2133080014229000413) 2:05.81 |
 | [i-doubt-that](clips/i-doubt-that.mp4) | I doubt that. | 1.4s | dismiss | [2128362013906899317](https://x.com/asukagrypr/status/2128362013906899317) 1:06.92 |
 | [i-have-no-idea-who-you-are](clips/i-have-no-idea-who-you-are.mp4) | I have no idea who you are. | 2.3s | dismiss, insult | [2128340629331828944](https://x.com/asukagrypr/status/2128340629331828944) 1:18.98 |
 | [i-m-like-okay-cool](clips/i-m-like-okay-cool.mp4) | I'm like, okay, cool. | 2.3s | dismiss | [2129346765648511220](https://x.com/asukagrypr/status/2129346765648511220) 1:21.14 |
@@ -213,6 +222,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [it-s-not-like-that](clips/it-s-not-like-that.mp4) | It's not like that. | 1.7s | dismiss | [2127897671851770082](https://x.com/asukagrypr/status/2127897671851770082) 5:29.88 |
 | [it-s-not-real](clips/it-s-not-real.mp4) | It's not real. | 1.3s | dismiss | [2127618965455425702](https://x.com/asukagrypr/status/2127618965455425702) 6:19.08 |
 | [it-was-a-complete-nothing-burger](clips/it-was-a-complete-nothing-burger.mp4) | It was a complete nothing burger. | 2.4s | dismiss | [2125805281506652369](https://x.com/asukagrypr/status/2125805281506652369) 1:56.92 |
+| [its-a-joke](clips/its-a-joke.mp4) | It's a joke. | 1.2s | dismiss | [2132701746933948882](https://x.com/TheGroyperr/status/2132701746933948882) 0:02.67 |
 | [let-her-go-bro](clips/let-her-go-bro.mp4) | Let her go, bro. | 2.6s | dismiss | [2130541384251908126](https://x.com/asukagrypr/status/2130541384251908126) 0:10.40 |
 | [let-it-burn-then](clips/let-it-burn-then.mp4) | Let it burn then. | 1.8s | dismiss | [2130900651517624417](https://x.com/asukagrypr/status/2130900651517624417) 10:42.56 |
 | [let-it-go](clips/let-it-go.mp4) | Let it go. | 1.5s | dismiss | [2132294949026898417](https://x.com/asukagrypr/status/2132294949026898417) 2:54.46 |
@@ -280,10 +290,12 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [glad-youre-back-in-the-church](clips/glad-youre-back-in-the-church.mp4) | But glad to hear you're back in the church. | 2.2s | faith, thanks | [2131796234071687441](https://x.com/FuentesUpdates/status/2131796234071687441) 1:07.08 |
 | [go-to-church-get-a-job](clips/go-to-church-get-a-job.mp4) | I'm telling young men, go to church, get a job, go to school, dress nicely, be kind to people you meet, hide your power level and engage with the political system. | 12.0s | faith | [2132982284991205648](https://x.com/NewAFClipper/status/2132982284991205648) 1:13.41 |
 | [god-bless-you](clips/god-bless-you.mp4) | God bless you all. | 0.8s | faith | [2131796234071687441](https://x.com/FuentesUpdates/status/2131796234071687441) 0:05.81 |
+| [god-can-save-the-world](clips/god-can-save-the-world.mp4) | God can save us. God can save the world. | 4.6s | faith | [2131502732028543033](https://x.com/TheGroyperr/status/2131502732028543033) 2:13.61 |
 | [god-is-in-control](clips/god-is-in-control.mp4) | God's will is good, and God's will prevails. God is in control. | 6.0s | faith | [2132709695790170191](https://x.com/asukagrypr/status/2132709695790170191) 2:00.82 |
 | [guided-by-christian-principles](clips/guided-by-christian-principles.mp4) | And within the law, we are trying to change the country in a peaceful way that is guided by Christian principles. | 7.8s | faith | [2132712715802263568](https://x.com/FuentesUpdates/status/2132712715802263568) 2:33.13 |
 | [i-am-a-christian](clips/i-am-a-christian.mp4) | I am a Christian. | 1.3s | faith | [2132712715802263568](https://x.com/FuentesUpdates/status/2132712715802263568) 0:07.67 |
 | [i-am-a-christian-it-is-evil-to-kill-people](clips/i-am-a-christian-it-is-evil-to-kill-people.mp4) | I am a Christian, it is evil to kill people. | 2.7s | faith | [2132703533317414952](https://x.com/asukagrypr/status/2132703533317414952) 5:15.11 |
+| [i-pray-to-god-no-further-violence](clips/i-pray-to-god-no-further-violence.mp4) | I pray to God there is no further violence. | 3.2s | faith | [2131502732028543033](https://x.com/TheGroyperr/status/2131502732028543033) 0:10.27 |
 | [just-find-god-please](clips/just-find-god-please.mp4) | Ideally just find God, please. | 2.4s | faith | [2127633027606151168](https://x.com/asukagrypr/status/2127633027606151168) 4:45.02 |
 | [manliest-man-is-to-be-like-christ](clips/manliest-man-is-to-be-like-christ.mp4) | That is, the manliest man is to be like Christ. | 4.0s | faith | [2126824624013083107](https://x.com/asukagrypr/status/2126824624013083107) 3:32.61 |
 | [peaceful-legal-and-christian](clips/peaceful-legal-and-christian.mp4) | Our approach is peaceful and legal and Christian and political. | 4.8s | faith | [2132984481678028897](https://x.com/MtnState_Gryp/status/2132984481678028897) 0:45.09 |
@@ -291,6 +303,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [thank-you-for-the-prayers](clips/thank-you-for-the-prayers.mp4) | Thank you for the prayers as well | 1.9s | faith, thanks | [2130539808510685626](https://x.com/asukagrypr/status/2130539808510685626) 3:31.15 |
 | [thats-just-blasphemous](clips/thats-just-blasphemous.mp4) | So that's just blasphemous and it's disrespectful, and, you know, we can't tolerate that. | 5.9s | faith, annoyed | [2127633027606151168](https://x.com/asukagrypr/status/2127633027606151168) 5:01.78 |
 | [warm-christian-loving-person](clips/warm-christian-loving-person.mp4) | I'm actually a warm Christian loving person, for people to give me a chance. | 4.9s | faith | [2131468170917552165](https://x.com/AmericaClipsHQ/status/2131468170917552165) 7:05.02 |
+| [what-makes-us-good-is-christ](clips/what-makes-us-good-is-christ.mp4) | And what makes us good is that we have Christ. | 3.0s | faith | [2131502732028543033](https://x.com/TheGroyperr/status/2131502732028543033) 1:01.89 |
 | [why-did-jesus-make-you-lose](clips/why-did-jesus-make-you-lose.mp4) | Why did, why did Jesus make you lose the election? | 3.2s | faith, question | [2133001723660910723](https://x.com/MtnState_Gryp/status/2133001723660910723) 0:39.53 |
 | [you-either-believe-in-god](clips/you-either-believe-in-god.mp4) | You either believe in God, which means you fear only God and obey only God and you keep God's law. | 6.5s | faith | [2132709695790170191](https://x.com/asukagrypr/status/2132709695790170191) 2:51.76 |
 | [because-i-m-smart](clips/because-i-m-smart.mp4) | Because I'm smart. | 1.2s | funny | [2128739548637352017](https://x.com/asukagrypr/status/2128739548637352017) 1:09.00 |
@@ -421,6 +434,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [like-you-you-re-so-not-prepared](clips/like-you-you-re-so-not-prepared.mp4) | Like you, you're so not prepared. | 3.0s | insult | [2130030050921845189](https://x.com/asukagrypr/status/2130030050921845189) 19:01.48 |
 | [losers-that-don-t-get-it](clips/losers-that-don-t-get-it.mp4) | losers that don't get it. | 2.0s | insult | [2131951361298473044](https://x.com/asukagrypr/status/2131951361298473044) 0:27.30 |
 | [losing-mentality](clips/losing-mentality.mp4) | Losing mentality. | 1.6s | insult | [2130030050921845189](https://x.com/asukagrypr/status/2130030050921845189) 29:33.56 |
+| [most-disgusting-human-being](clips/most-disgusting-human-being.mp4) | It's one of the most disgusting human beings I've ever seen in my life. | 4.0s | insult | [2133057586526376359](https://x.com/asukagrypr/status/2133057586526376359) 1:34.72 |
 | [my-job-is-like-babysitting-idiots](clips/my-job-is-like-babysitting-idiots.mp4) | My job is like babysitting idiots. | 3.7s | insult, funny | [2129346765648511220](https://x.com/asukagrypr/status/2129346765648511220) 2:42.06 |
 | [no-balls-no-penis](clips/no-balls-no-penis.mp4) | No balls. No balls. You have no penis and no balls. | 5.8s | insult, funny | upload 0:00.00 |
 | [no-courage](clips/no-courage.mp4) | No courage. | 1.2s | insult | [2130030050921845189](https://x.com/asukagrypr/status/2130030050921845189) 25:33.76 |
@@ -436,6 +450,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [someone-has-to-flip-the-fucking-burgers-asshole](clips/someone-has-to-flip-the-fucking-burgers-asshole.mp4) | Someone has to flip the fucking burgers, asshole. | 3.3s | insult | [2132726375547347408](https://x.com/asukagrypr/status/2132726375547347408) 0:13.40 |
 | [that-is-retarded](clips/that-is-retarded.mp4) | That is retarded. | 1.4s | insult | [2129346765648511220](https://x.com/asukagrypr/status/2129346765648511220) 0:26.03 |
 | [thats-just-retarded](clips/thats-just-retarded.mp4) | That's just retarded. | 1.6s | insult | [2131246011427537246](https://x.com/asukagrypr/status/2131246011427537246) 2:52.75 |
+| [thats-what-an-idiot-would-do](clips/thats-what-an-idiot-would-do.mp4) | That is what an idiot would do. | 3.1s | insult | [2133059514865951125](https://x.com/TheGroyperr/status/2133059514865951125) 2:21.35 |
 | [the-broke-the-lame-the-weak](clips/the-broke-the-lame-the-weak.mp4) | The broke, the lame, the weak. | 3.5s | insult | [2132726375547347408](https://x.com/asukagrypr/status/2132726375547347408) 1:14.78 |
 | [the-guy-doesn-t-even-know-how-to-walk](clips/the-guy-doesn-t-even-know-how-to-walk.mp4) | The guy doesn't even know how to walk. | 2.1s | insult | [2130900651517624417](https://x.com/asukagrypr/status/2130900651517624417) 10:05.24 |
 | [the-guys-an-idiot](clips/the-guys-an-idiot.mp4) | The guy's an idiot. | 1.0s | insult | [2128735316777591174](https://x.com/asukagrypr/status/2128735316777591174) 0:19.25 |
@@ -469,6 +484,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [you-re-hopeless-hopeless-question](clips/you-re-hopeless-hopeless-question.mp4) | You're hopeless, hopeless question. | 2.9s | insult | [2125823453517484152](https://x.com/asukagrypr/status/2125823453517484152) 0:06.88 |
 | [you-re-no-hamilton](clips/you-re-no-hamilton.mp4) | You're no Hamilton. | 1.7s | insult | [2130030050921845189](https://x.com/asukagrypr/status/2130030050921845189) 27:40.16 |
 | [you-re-you-re-no-john-adams](clips/you-re-you-re-no-john-adams.mp4) | You're, you're no John Adams. | 1.6s | insult | [2130030050921845189](https://x.com/asukagrypr/status/2130030050921845189) 27:38.36 |
+| [you-stupid-bastard](clips/you-stupid-bastard.mp4) | You stupid bastard. | 1.6s | insult | [2132973993187553448](https://x.com/FuentesUpdates/status/2132973993187553448) 0:48.79 |
 | [you-wrecked-everything](clips/you-wrecked-everything.mp4) | You wrecked everything. | 1.6s | insult | [2131951361298473044](https://x.com/asukagrypr/status/2131951361298473044) 1:58.44 |
 | [youre-a-pussy-dude](clips/youre-a-pussy-dude.mp4) | You're a pussy, dude. | 1.3s | insult | [2130905844267262355](https://x.com/asukagrypr/status/2130905844267262355) 0:12.13 |
 | [ask-yourself-this](clips/ask-yourself-this.mp4) | Ask yourself this. | 1.8s | question | [2130891318285254831](https://x.com/asukagrypr/status/2130891318285254831) 0:07.62 |
@@ -522,6 +538,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [it-s-very-curious-very-curious](clips/it-s-very-curious-very-curious.mp4) | It's very curious, very curious. | 2.2s | sarcasm | [2125451504131911803](https://x.com/asukagrypr/status/2125451504131911803) 4:07.50 |
 | [it-s-very-interesting](clips/it-s-very-interesting.mp4) | It's very interesting. | 1.8s | sarcasm | [2130882870281752658](https://x.com/asukagrypr/status/2130882870281752658) 3:53.14 |
 | [just-have-a-can-do-attitude](clips/just-have-a-can-do-attitude.mp4) | Just have a can do attitude. | 2.5s | sarcasm | [2125114897256378495](https://x.com/asukagrypr/status/2125114897256378495) 3:10.38 |
+| [just-hilarious-stuff](clips/just-hilarious-stuff.mp4) | Just hilarious stuff. | 2.0s | sarcasm | [2133058484040265826](https://x.com/asukagrypr/status/2133058484040265826) 2:59.91 |
 | [life-is-filled-with-disappointment](clips/life-is-filled-with-disappointment.mp4) | Life is filled with disappointment. | 2.9s | sarcasm | [2132724005266502093](https://x.com/asukagrypr/status/2132724005266502093) 2:34.20 |
 | [like-wow-i-m-embarrassed-now](clips/like-wow-i-m-embarrassed-now.mp4) | Like, wow, I'm embarrassed now. | 1.9s | sarcasm | [2127897671851770082](https://x.com/asukagrypr/status/2127897671851770082) 2:56.70 |
 | [maybe-there-s-some-sort-of-misunderstanding-ther](clips/maybe-there-s-some-sort-of-misunderstanding-ther.mp4) | Maybe there's some sort of misunderstanding there. | 3.6s | sarcasm | [2132711837095583873](https://x.com/asukagrypr/status/2132711837095583873) 1:23.04 |
@@ -644,6 +661,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [they-ve-been-lying-to-you](clips/they-ve-been-lying-to-you.mp4) | They've been lying to you. | 1.8s | told-you | [2128724129985810774](https://x.com/asukagrypr/status/2128724129985810774) 1:32.70 |
 | [think-about-it](clips/think-about-it.mp4) | Think about it. | 1.5s | told-you | [2128717566764007474](https://x.com/asukagrypr/status/2128717566764007474) 7:48.46 |
 | [well-well-well](clips/well-well-well.mp4) | Well, well, well. | 0.7s | told-you | [2130537519649587204](https://x.com/asukagrypr/status/2130537519649587204) 0:05.88 |
+| [wrong-about-everything-stop-listening](clips/wrong-about-everything-stop-listening.mp4) | At a certain point, if you're just wrong about everything, maybe people need to stop listening. | 5.0s | told-you, insult | [2133064437859016736](https://x.com/TheGroyperr/status/2133064437859016736) 0:08.37 |
 | [yeah-i-said-it](clips/yeah-i-said-it.mp4) | Yeah, I said it. | 1.5s | told-you | [2127998114544202049](https://x.com/asukagrypr/status/2127998114544202049) 2:17.42 |
 | [you-don-t-get-to-pick-and-choose](clips/you-don-t-get-to-pick-and-choose.mp4) | You don't get to pick and choose. | 1.9s | told-you | [2130529377247195292](https://x.com/asukagrypr/status/2130529377247195292) 3:22.60 |
 | [you-need-to-deeply-understand-this](clips/you-need-to-deeply-understand-this.mp4) | You need to deeply understand this. | 3.9s | told-you | [2131880477195903120](https://x.com/asukagrypr/status/2131880477195903120) 8:09.16 |
