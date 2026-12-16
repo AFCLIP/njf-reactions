@@ -32,6 +32,7 @@ MOODS = {
     "question": ("Questions", "why what how huh explain"),
     "hype": ("Hype", "lets go fire win hype amazing"),
     "thanks": ("Thanks", "thank you thanks appreciate good job"),
+    "faith": ("Religious", "god jesus christ pray prayer church bless christian faith religion religious amen"),
 }
 
 
