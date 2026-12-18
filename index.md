@@ -348,6 +348,7 @@ Ready-to-post Nick reaction clips (no logo card). Pull one: `python -P njfreact/
 | [we-ll-come-in-through-the-back-door](clips/we-ll-come-in-through-the-back-door.mp4) | We'll come in through the back door. | 2.0s | funny | [2132706498375761963](https://x.com/FuentesUpdates/status/2132706498375761963) 2:43.80 |
 | [wish-granted](clips/wish-granted.mp4) | Wish granted. | 1.1s | funny | [2130449152484188417](https://x.com/asukagrypr/status/2130449152484188417) 1:05.42 |
 | [you-know-what-s-funny](clips/you-know-what-s-funny.mp4) | You know what's funny? | 1.2s | funny | [2126466792839434546](https://x.com/asukagrypr/status/2126466792839434546) 0:08.04 |
+| [you-must-eat-box](clips/you-must-eat-box.mp4) | You must eat box. You have to eat her box. You have to munch. | 8.9s | funny | [2133683658099716321](https://x.com/TheGroyperr/status/2133683658099716321) 0:00.00 |
 | [you-re-in-bed-with-five-dogs](clips/you-re-in-bed-with-five-dogs.mp4) | You're in bed with five dogs. | 2.3s | funny | [2131249455458652340](https://x.com/FuentesUpdates/status/2131249455458652340) 5:06.34 |
 | [bring-it-on](clips/bring-it-on.mp4) | Bring it on. | 1.2s | hype | [2131101291053199608](https://x.com/AestheticsSave/status/2131101291053199608) 0:41.18 |
 | [chaos](clips/chaos.mp4) | Chaos. | 1.1s | hype | [2128724129985810774](https://x.com/asukagrypr/status/2128724129985810774) 2:55.24 |
