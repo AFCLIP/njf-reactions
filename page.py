@@ -193,6 +193,17 @@ function card(r){
  return d;
 }
 DATA.forEach(r=>r.h=(r.l+" "+r.n.replace(/-/g," ")+" "+r.m.join(" ")+" "+r.k+" "+r.x.join(" ")).toLowerCase().replace(/[^a-z0-9 ]/g,""));
+const norm=t=>t.toLowerCase().replace(/[^a-z0-9 ]/g,"").replace(/\s+/g," ").trim();
+DATA.forEach(r=>{r.L=norm(r.l);r.W=r.L.split(" ");r.N=norm(r.n.replace(/-/g," "))});
+function score(r,q){                  // what he says counts most; mood words only break ties
+ const ph=q.join(" ");let sc=0;
+ if(r.L==ph)sc+=400; else if((" "+r.L+" ").includes(" "+ph+" "))sc+=200; else if(r.L.includes(ph))sc+=100;
+ for(const w of q){
+  if(r.W.includes(w))sc+=30; else if(r.W.some(x=>x.startsWith(w)))sc+=15; else if(r.L.includes(w))sc+=6;
+  else if(r.N.includes(w))sc+=3; else sc+=1;
+ }
+ return sc-r.W.length*0.5;            // shorter lines first among equals
+}
 const CARDS=new Map(), get=r=>CARDS.get(r.n)||(CARDS.set(r.n,card(r)),CARDS.get(r.n));
 const PAGE=48; let ROWS=[], shown=0;
 function more(){const g=$("grid"), f=document.createDocumentFragment();ROWS.slice(shown,shown+PAGE).forEach(r=>f.appendChild(get(r)));shown+=PAGE;g.appendChild(f)}
@@ -200,7 +211,8 @@ function draw(){
  stop();
  const q=$("q").value.toLowerCase().replace(/[^a-z0-9 ]/g,"").split(/\s+/).filter(Boolean), s=$("sort").value;
  let rows=DATA.filter(r=>match(r,q));
- rows.sort(s=="az"?(a,b)=>a.l.localeCompare(b.l):s=="short"?(a,b)=>a.s-b.s:s=="long"?(a,b)=>b.s-a.s:(a,b)=>b.o-a.o);
+ const by=s=="az"?(a,b)=>a.l.localeCompare(b.l):s=="short"?(a,b)=>a.s-b.s:s=="long"?(a,b)=>b.s-a.s:(a,b)=>b.o-a.o;
+ if(q.length){rows.forEach(r=>r._s=score(r,q));rows.sort((a,b)=>(b._s-a._s)||by(a,b))}else rows.sort(by);
  ROWS=rows;shown=0;$("grid").replaceChildren();more();
  $("count").textContent=`Reactions (${rows.length}${rows.length<DATA.length?" of "+DATA.length:""})`;
  $("empty").style.display=rows.length?"none":"block";
